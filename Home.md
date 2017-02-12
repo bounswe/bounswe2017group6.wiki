@@ -12,6 +12,6 @@
 * Berkay Kozan
 * Yusufcan Manav (Communicator)
 * Ahmet Ozan Tatlısu
-* Alperen Yakut
+* [Alperen Yakut](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Yakut)
 
 #Meeting Notes:

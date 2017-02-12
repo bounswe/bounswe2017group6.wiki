@@ -1,6 +1,6 @@
 #Welcome to the bounswe2017group6 wiki!
 
-Team Members:
+#Team Members:
 
 * Yağmur Ceren Dardağan
 * Mustafa Şışık
@@ -13,3 +13,5 @@ Team Members:
 * Yusufcan Manav
 * Ahmet Ozan Tatlısu
 * Alperen Yakut
+
+#Meeting Notes:

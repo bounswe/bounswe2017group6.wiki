@@ -7,10 +7,10 @@
 * Utku Alhan
 * Muhammed Fatih Balın
 * Alperen Kürşat Özkan
-* Emre Eren
+* [Emre Eren](https://github.com/bounswe/bounswe2017group6/wiki/Emre-Eren)
 * Yusuf Hakan Kalaycı
 * Berkay Kozan
-* Yusufcan Manav
+* Yusufcan Manav (Communicator)
 * Ahmet Ozan Tatlısu
 * Alperen Yakut
 

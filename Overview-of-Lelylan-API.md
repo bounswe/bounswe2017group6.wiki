@@ -7,7 +7,7 @@ Lelylan offers features and REST APIs for users to be able to integrate their ho
 With Lelylan developers can build secure applications and services that use real-time data coming from the real world to create the future connected house. 
 Lelylan breaks up the Internet of Things complexities by providing a highly elastic and highly scalable way to build, deploy and manage modern iot applications based on microservices. Based on a clear API, a complete test suite, and a secure communication (HTTP, MQTT), every service is dedicated to one task (e.g. mqtt, device api, webhooks) creating an easier to maintain code and reducing the time to market by ~30%. 
 
-http://dev.lelylan.com
+http://dev.lelylan.com/ 
 https://www.programmableweb.com/api/lelylan 
 http://www.rubydoc.info/gems/lelylan-rb/0.0.3
 

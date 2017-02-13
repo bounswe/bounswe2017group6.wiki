@@ -147,7 +147,31 @@ MQTT is a publish/subscribe, extremely simple and lightweight messaging protocol
 If MQTT isn't available use the URI Flow. It makes the physical device accessible through a Public IP Address and if you do not have one, you can create a tunnel with solutions like ngrock, Forward or Pagekite.
 
 ##Type API
-..
+Lelylan's type API describes devices' structure. Type is consist of following three key  elements; properties, functions and statuses. Properties are what may vary in time, like  status of device, or brightness of a displaY etc. Functions are what the device is capable of like turning on-off, changing brightness etc. Statuses are what the device is doing in a specific time, like a device can be busy, on, off etc.
+
+Type API's functions break down in 4.
+
+###Type API
+ 
+This part is about getting extended information about a type, listing owned types, creating new types, or deleting types.
+
+###Properties API
+
+This part is about getting detailed information about the properties of a device, listing properties, creating and deleting properties.
+
+###Functions API
+
+This is the part where user can have information about functions of a device, create a function delete a function, or list the owned functions.
+
+###Status API
+
+This part is for getting detailed information about status of a device, deleting a status, creating a status, listing the owned statuses.
+
+
+You can have more information about Type API functions from [here](http://dev.lelylan.com/api#api-type).
+
+
+
 ##Realtime API
 ..
 ###Overview

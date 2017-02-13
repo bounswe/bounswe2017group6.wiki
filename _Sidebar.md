@@ -11,3 +11,4 @@
 * [Berkay Kozan](https://github.com/bounswe/bounswe2017group6/wiki/Berkay-Kozan)
 * [Yusufcan Manav](https://github.com/bounswe/bounswe2017group6/wiki/Yusufcan-Manav)
 * [Alperen Yakut](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Yakut)
+* [Yusuf Hakan Kalayci](https://github.com/bounswe/bounswe2017group6/wiki/Yusuf-Hakan-Kalayci)

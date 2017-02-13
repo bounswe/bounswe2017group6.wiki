@@ -252,6 +252,39 @@ Example Body Request
 The response is explained in the following table:
 
 ![Table2](http://i.imgur.com/FPX330b.png)
+
+###GET /subscriptions
+
+Returns the list of all subscriptions related to a client.
+
+####Resource URL
+
+    GET http://api.lelylan.com/subscriptions
+
+###Parameters
+
+![Table2](http://i.hizliresim.com/pXyOBn.png)
+
+###Example Request Code(in Python)
+
+    import lelylan
+    from lelylan import oauth, subscriptions
+    oauth.oauth('<client_id>', '<client_secret>')
+
+    subs = subscriptions.get_all_sub()
+
+###Example header response
+
+    HTTP/1.1 200 OK
+
+###Example body response
+
+    [
+      { # subscription representation },
+      { # subscription representation },
+      ...
+    ]
+
 ## Resources
 
 * [Lelylan Dev Center](http://dev.lelylan.com/)

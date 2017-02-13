@@ -241,7 +241,26 @@ Example request in Python
     oauth.oauth('<client_id>', '<client_secret>')
     
     subscription = subscriptions.get_sub('<id>')
-    
+Example respons
+
+`HTTP/1.1 200 OK`
+
+Example Body Request
+
+    {
+      "uri": "http://api.lelylan.com/subscriptions/508acdffd033a9ea77000026",
+      "id": "508acdffd033a9ea77000026",
+      "client": { "uri": "http://people.lelylan.com/oauth/applications/508acdffd033a9ea77025" },
+      "resource": "devices",
+      "event": "property-update",
+      "callback_uri": "http://callback.com/lelylan",
+      "created_at": "2012-10-26T17:53:03Z",
+      "updated_at": "2012-10-26T17:53:03Z"
+    }
+
+The response is explained in the following table:
+
+![Table2](blob:http://imgur.com/9a4c8c2f-b824-4d2d-9278-4f5789d7c9c4)
 ## Resources
 
 * [Lelylan Dev Center](http://dev.lelylan.com/)

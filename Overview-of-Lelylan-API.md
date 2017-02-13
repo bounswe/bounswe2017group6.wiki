@@ -126,6 +126,13 @@ Physical devices are the objects you touch and interact with everyday of your li
 ###How does it work
 
 Any request sent to the Lelylan API is forwarded to the physical device, which is in charge of applying the desired changes and of sending back a confirmation message when those are made. The physical device also needs to send to communicate to Lelylan when its status changes (for example somebody turns a light on using a physical switch). 
+
+###MQTT
+MQTT is a publish/subscribe, extremely simple and lightweight messaging protocol, designed for constrained devices and low-bandwidth, high-latency or unreliable networks. It provides full API interaction, as well as push notifications and subscriptions.
+
+###URI Flow
+If MQTT isn't available use the URI Flow. It makes the physical device accessible through a Public IP Address and if you do not have one, you can create a tunnel with solutions like ngrock, Forward or Pagekite.
+
 ##Type API
 ..
 ##Realtime API

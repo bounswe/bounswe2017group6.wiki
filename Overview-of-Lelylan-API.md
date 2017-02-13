@@ -33,3 +33,7 @@ Any request sent to the Lelylan API is forwarded to the physical device, which i
 ..
 ##Realtime API
 ..
+
+## Resources
+
+* [Lelylan Dev Center](http://dev.lelylan.com/)

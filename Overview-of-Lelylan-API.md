@@ -144,7 +144,6 @@ Note: This callback URL must support the post method.
 To get real-time updates you should subscribe to a resource its related event. The table below describes the available resources and event that you can subscribe.
 
 ![Table](http://i.imgur.com/BjohJEf.png)
-
 ###Receiving Updates
 When a user creates an event, a post request is sent to the callback URL defined in the subscription.
 ####Payload Example
@@ -172,6 +171,11 @@ When a user creates an event, a post request is sent to the callback URL defined
     }
 
 ####Explanation
+
+![Explanation](http://i.imgur.com/jhmk6Zz.png)
+
+####Callback response
+When the callback URL is called, it is responded with a 2xx HTTP status. If a different HTTP status is received, Lelylan will try to re-send the payload 10 times with an exponentially growing delay between the requests (1 sec, 3 secs, 9 secs, 27 secs, ..., 16 hours). If there will be 10 failed call attempt the event is set as processed and no more calls are made.
 
 
 ## Resources

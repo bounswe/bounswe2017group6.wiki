@@ -131,16 +131,19 @@ Any request sent to the Lelylan API is forwarded to the physical device, which i
 ##Realtime API
 ..
 ###Overview
-Leylan’s real-time updates give us capability of getting notifications instantly. The API has two basic features.
-1)It posts to consumer’s servers new data when it is available rather than polling the Lelylan servers to detect to perceive what's going on. 
+Leylan’s real-time updates give us capability of getting notifications instantly. The API has two basic features:
+
+1)It posts to consumer’s servers new data when it is available rather than polling the Lelylan servers to detect to perceive what's going on.
+
 2)Developers running servers like AngularJS can provide real-time experiences to their users.
 ###How to Start
-Register a client to obtain a Client ID and Client Secret and create a callback URL. It is that simple 
+Register a client to obtain a Client ID and Client Secret and create a callback URL. It is that simple.
+
 Note: This callback URL must support the post method.
 ###Events
 To get real-time updates you should subscribe to a resource its related event. The table below describes the available resources and event that you can subscribe.
 
---> table
+![Table](http://i.imgur.com/BjohJEf.png)
 
 ###Receiving Updates
 When a user creates an event, a post request is sent to the callback URL defined in the subscription.
@@ -168,7 +171,7 @@ When a user creates an event, a post request is sent to the callback URL defined
       }
     }
 
-
+####Explanation
 
 
 ## Resources

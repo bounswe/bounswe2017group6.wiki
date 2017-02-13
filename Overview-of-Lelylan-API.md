@@ -197,7 +197,16 @@ When a user creates an event, a post request is sent to the callback URL defined
 ####Callback response
 When the callback URL is called, it is responded with a 2xx HTTP status. If a different HTTP status is received, Lelylan will try to re-send the payload 10 times with an exponentially growing delay between the requests (1 sec, 3 secs, 9 secs, 27 secs, ..., 16 hours). If there will be 10 failed call attempt the event is set as processed and no more calls are made.
 
+####Security check
+Verify the X-Hub-Signature header to see if the received payload comes from Lelylan. This is a SHA-1 signed hexadecimal digest using your client secret as key and the payload as message.
 
+###Subscribtion API
+In order to get realtime notification, one should need to create a subscription. Check out the Subscriptions API above to undestand how to receive the desired updates.
+###Get a Subscribtion
+
+GET /subscriptions/:id
+
+Returns extended information for a given subscription identified from its ID.
 ## Resources
 
 * [Lelylan Dev Center](http://dev.lelylan.com/)

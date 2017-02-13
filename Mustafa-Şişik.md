@@ -4,5 +4,7 @@ I am a computer engineering student at Bogazici University. Software development
 
 # CONTACT
 
-Mobile : +90 507 811 1136
+Mobile : +90 507 811 1136 
+***
+
 E-mail : mustafa.sisik@boun.edu.tr

@@ -10,3 +10,4 @@
 * [Ahmet Ozan Tatlısu](https://github.com/bounswe/bounswe2017group6/wiki/Ahmet-Ozan-Tatlisu)
 * [Berkay Kozan](https://github.com/bounswe/bounswe2017group6/wiki/Berkay-Kozan)
 * [Yusufcan Manav](https://github.com/bounswe/bounswe2017group6/wiki/Yusufcan-Manav)
+* [Alperen Yakut](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Yakut)

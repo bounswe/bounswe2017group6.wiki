@@ -206,7 +206,8 @@ In order to get realtime notification, one should need to create a subscription.
 
 GET /subscriptions/:id
 
-Returns extended information for a given subscription identified from its ID.
+Returns extended information for a given subscription identified from its ID. Here, the only parameter is id.
+`GET http://api.lelylan.com/subscriptions/:id`
 ## Resources
 
 * [Lelylan Dev Center](http://dev.lelylan.com/)

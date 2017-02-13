@@ -13,3 +13,5 @@
 * [Alperen Yakut](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Yakut)
 * [Yusuf Hakan Kalayci](https://github.com/bounswe/bounswe2017group6/wiki/Yusuf-Hakan-Kalayci)
 * [Yağmur Ceren Dardağan](https://github.com/bounswe/bounswe2017group6/wiki/Ya%C4%9Fmur-Ceren-Darda%C4%9Fan)
+* [Utku Alhan](https://github.com/bounswe/bounswe2017group6/wiki/Utku-Alhan)
+* [Mustafa Şişik](https://github.com/bounswe/bounswe2017group6/wiki/Mustafa-%C5%9Ei%C5%9Fik)

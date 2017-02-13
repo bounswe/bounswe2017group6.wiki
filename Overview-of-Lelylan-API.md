@@ -233,6 +233,15 @@ GET /subscriptions/:id
 Returns extended information for a given subscription identified from its ID. Here, the only parameter is id.
 
 `GET http://api.lelylan.com/subscriptions/:id`
+
+Example request in Python
+    
+    import lelylan
+    from lelylan import oauth, subscriptions
+    oauth.oauth('<client_id>', '<client_secret>')
+    
+    subscription = subscriptions.get_sub('<id>')
+    
 ## Resources
 
 * [Lelylan Dev Center](http://dev.lelylan.com/)

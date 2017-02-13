@@ -6,5 +6,5 @@ My name is Utku Alhan and I'm a senior-year undergraduate student at Boğaziçi 
 
 You can reach me as follows:
 
-* *phone*: +90 (537) 596 61 15
-* *e-mail*: utkualhan@gmail.com
+* **phone**: +90 (537) 596 61 15
+* **e-mail**: utkualhan@gmail.com

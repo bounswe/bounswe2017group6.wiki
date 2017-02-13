@@ -4,7 +4,7 @@
 
 * Yağmur Ceren Dardağan
 * Mustafa Şışık
-* Utku Alhan
+* [Utku Alhan](https://github.com/bounswe/bounswe2017group6/wiki/Utku-Alhan)
 * [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2017group6/wiki/Muhammed-Fatih-Bal%C4%B1n)
 * Alperen Kürşat Özkan
 * [Emre Eren](https://github.com/bounswe/bounswe2017group6/wiki/Emre-Eren)

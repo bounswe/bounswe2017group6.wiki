@@ -8,7 +8,7 @@
 * [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2017group6/wiki/Muhammed-Fatih-Bal%C4%B1n)
 * Alperen Kürşat Özkan
 * [Emre Eren](https://github.com/bounswe/bounswe2017group6/wiki/Emre-Eren)
-* Yusuf Hakan Kalaycı
+* [Yusuf Hakan Kalaycı](https://github.com/bounswe/bounswe2017group6/wiki/Yusuf-Hakan-Kalayci)
 * [Berkay Kozan](https://github.com/bounswe/bounswe2017group6/wiki/Berkay-Kozan)
 * [Yusufcan Manav (Communicator)](https://github.com/bounswe/bounswe2017group6/wiki/Yusufcan-Manav)
 * [Ahmet Ozan Tatlısu](https://github.com/bounswe/bounswe2017group6/wiki/Ahmet-Ozan-Tatlisu)

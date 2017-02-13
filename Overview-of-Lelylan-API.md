@@ -260,7 +260,7 @@ Example Body Request
 
 The response is explained in the following table:
 
-![Table2](blob:http://imgur.com/9a4c8c2f-b824-4d2d-9278-4f5789d7c9c4)
+![Table2](http://i.imgur.com/FPX330b.png)
 ## Resources
 
 * [Lelylan Dev Center](http://dev.lelylan.com/)

@@ -1,26 +1,123 @@
 ##What is API
 ..
-##Overview and Device API
-
-Overview
+##Overview
 
 [Lelylan API](https://dev.lelylan.com/api) lets you monitor and control any physical devices such as cameras, locks, coffee machines etc. in real time. It is based on three key concepts: devices, physicals and types. 
 
-Devices
+### Devices
 
 The term "Device" is used for everything you interact with in your daily life like sensors, lights, thermostats, locks, bikes, cars and much more. Using Device API, you can create, monitor and control any of those objects you interact with.
 
-Physicals
+### Physicals
 
 Physicals are the real objects you interact with, whereas Devices are their virtual representations. In order to start using Lelylan and interacting with the physical world, the physical device needs to have an Internet connection and implement the Physical API.
 
-Types
+### Types
 
 Types describe the structure of a device. Basically, every Type is a collection of three key elements: properties (what vary during time), functions (what a device can do) and statuses (the status of the device at a specific time)
 
-You can use Lelylan API in a variety of environments including Python, Ruby, AngularJS, Node.js and Curl.
+The developer can use Lelylan API in a variety of environments including Python, Ruby, AngularJS, Node.js and Curl.
 
-##Physical API
+## Device API
+
+The Device API allows one to interact with devices. Using this API, one can define, monitor, update and activate or deactivate a device. Remember that a device need not be connected physically to the real world, it may just be a representation of any object.
+
+### Functions
+
+There are several functions under the Device API. For the CURL user, all functions are called by accessing some directory of the URL https://api.lelylan.com - so, for example, the first GET function will be called as follows:
+
+    GET https://api.lelylan.com/devices/:id
+
+Most functions have optional additional arguments, but it's quite tedious to have a UNIX-style "man page" here, so these can be found at the [Lelylan API Center](http://http://dev.lelylan.com/api) for the curious reader.
+
+The functions are listed below:
+
+#### GET /devices/:id
+Returns extended information for the device with the given ID. An example output can be found at the end of this section.
+
+#### GET /devices/:id/privates 
+Returns private information for the device with the given ID.
+
+#### GET /devices
+Returns a list of all owned devices.
+
+#### POST /devices
+Creates a device and then retrieves extended information from the newly-created device (i.e. GET it).
+
+#### PUT /devices/:id
+Updates a device, then GETs it.
+
+#### PUT /devices/:id/properties
+Updates a device's properties, then GETs it. This change is also propagated into the real world, if applicable.
+
+#### DELETE /devices/:id
+Deletes a device and GETs it ("shoot first, ask questions later").
+
+#### POST /activations
+Activates a device through its activation code and then GETs it.
+
+Activation codes to devices are similar to keys - the initial creator of the device is given the activation code upon creation and is considered the owner of that device until they deactivate the said device. Upon deactivation, the "ownership" passes to whomever activates the device next.
+
+#### DELETE /activations/:activation-code
+Deactivates a device, then GETs it. The device remains under the current owner's ownership until it is claimed (activated) by someone else.
+
+### Example API Usage: retrieve a lightbulb's information
+
+Let us say we have a lightbulb represented with device ID 5042344b95fc441000000001. (Note the mind-bogglingly large hexadecimal identifier - there are a **lot** of things on the Internet of things.) We can use the GET function via curl as follows to get information for the bulb:
+
+    curl https://api.lelylan.com/devices/5042344b95fc441000000001 \
+     -H 'Authorization: Bearer <token>'
+
+An example HTML body response is below:
+
+    {
+      "uri": "https://api.lelylan.com/devices/5042344b95fc441000000001",
+      "id": "5042344b95fc441000000001",
+      "name": "Light",
+      "type": {
+        "id": "5042310470eda60a0000000d",
+        "uri": "https://api.lelylan.com/types/5042310470eda60a0000000d"
+      },
+      "categories": ["lights"],
+      "physical": { "uri": "https://arduino.house.com/5042205c70eda61" },
+      "pending": false,
+      "properties": [{
+        "uri": "https://api.lelylan.com/properties/518be5a700045e1521000001",
+        "id": "518be5a700045e1521000001",
+        "value": "off",
+        "expected": "off",
+        "pending": false,
+        "accepted": [
+          { "key": "on", "value": "On" },
+          { "key": "off", "value": "Off" }
+        ]
+      }, {
+        "uri": "https://api.lelylan.com/properties/50420c3a267ff51300000001",
+        "id": "50420c3a267ff51300000001",
+        "value": "100",
+        "expected": "100",
+        "pending": false,
+        "accepted": []
+      }],
+      "owner": {
+        "id": "5036227a4f1b030200000001",
+        "uri": "https://api.lelylan.com/people/5036227a4f1b030200000001"
+      },
+      "maker": {
+        "id": "5036227a4f1b030200000001",
+        "uri": "https://api.lelylan.com/people/5036227a4f1b030200000001"
+      },
+      "activated": true,
+      "created_at": "2013-05-13T14:22:11Z",
+      "updated_at": "2013-05-13T16:41:57Z",
+      "updated_from": "Alice"
+    }
+
+The body response is of the format "<variable_name>" : "<variable_value>" and pretty self-explanatory. A close inspection of the above reply will reveal that the device has the name Light, is of the category "Lights", represents a physical lightbulb that can be found at the URI `https://arduino.house.com/5042205c70eda61`, has an owner that has some ID can be found at yet another URI `https://api.lelylan.com/people/5036227a4f1b030200000001` and was activated by Alice. Note that the way everything is linked provides easy access from a physical object to its virtual representation to its owner.
+
+A more detailed explanation of variables can be found at the [Lelylan API Center](http://dev.lelylan.com/api#get-a-device).
+
+## Physical API
 
 ###What is a Physical Device
 

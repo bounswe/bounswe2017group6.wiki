@@ -1,18 +1,9 @@
 ##What is API
 
-What is LELYLAN API? 
-Lelylan is an IoT cloud platform based on a lightweight microservices architecture. 
-The Lelylan platform is both hardware-agnostic and platform-agnostic. This means that you can connect any hardware, from the ESP8266 to the most professional embedded hardware solution and everything in between - and it can run on any public cloud, your own private datacenter, or even in a hybrid environment, whether virtualized or bare metal. 
-Lelylan offers features and REST APIs for users to be able to integrate their home systems and electronic devices and be able to control them from the web. The Lelylan API allows developers to access and integrate the functionality of Lelylan with other devices, systems, and applications. Lelylan makes it easy for developers to monitor and control all devices in your house providing a simple, self descriptive and consistent representation of them. Lelylan maps every device in your house to a unique URI which will provide a simple access over it. 
-With Lelylan developers can build secure applications and services that use real-time data coming from the real world to create the future connected house. 
-Lelylan breaks up the Internet of Things complexities by providing a highly elastic and highly scalable way to build, deploy and manage modern iot applications based on microservices. Based on a clear API, a complete test suite, and a secure communication (HTTP, MQTT), every service is dedicated to one task (e.g. mqtt, device api, webhooks) creating an easier to maintain code and reducing the time to market by ~30%. 
+Application program interface (API) is a set of routines, protocols, and tools for building software applications. An API specifies how software components should interact.  It serves as an interface between different software programs and facilitates their interaction, similar to the way the user interface facilitates interaction between humans and computers. Additionally, APIs are used when programming graphical user interface (GUI) components. A good API makes it easier to develop a program by providing all the building blocks. A programmer then puts the blocks together. 
+To help visualize this concept, imagine an API as the middleman between a programmer and an application. This middleman accepts requests and, if that request is allowed, returns the data. The middleman also informs programmers about everything they can request, exactly how to ask for it and how to receive it. 
 
-http://dev.lelylan.com/
-
-https://www.programmableweb.com/api/lelylan
-
-http://www.rubydoc.info/gems/lelylan-rb/0.0.3
-
+![API](https://media.sproutsocial.com/uploads/2015/04/API_defined3-02.png)
 ##Overview
 
 [Lelylan API](https://dev.lelylan.com/api) lets you monitor and control any physical devices such as cameras, locks, coffee machines etc. in real time. It is based on three key concepts: devices, physicals and types. 

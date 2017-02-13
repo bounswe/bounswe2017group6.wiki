@@ -9,3 +9,4 @@
 * [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2017group6/wiki/Muhammed-Fatih-Bal%C4%B1n)
 * [Ahmet Ozan Tatlısu](https://github.com/bounswe/bounswe2017group6/wiki/Ahmet-Ozan-Tatlisu)
 * [Berkay Kozan](https://github.com/bounswe/bounswe2017group6/wiki/Berkay-Kozan)
+* [Yusufcan Manav](https://github.com/bounswe/bounswe2017group6/wiki/Yusufcan-Manav)

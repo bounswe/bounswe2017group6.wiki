@@ -130,6 +130,46 @@ Any request sent to the Lelylan API is forwarded to the physical device, which i
 ..
 ##Realtime API
 ..
+###Overview
+Leylan’s real-time updates give us capability of getting notifications instantly. The API has two basic features.
+1)It posts to consumer’s servers new data when it is available rather than polling the Lelylan servers to detect to perceive what's going on. 
+2)Developers running servers like AngularJS can provide real-time experiences to their users.
+###How to Start
+Register a client to obtain a Client ID and Client Secret and create a callback URL. It is that simple 
+Note: This callback URL must support the post method.
+###Events
+To get real-time updates you should subscribe to a resource its related event. The table below describes the available resources and event that you can subscribe.
+
+--> table
+
+###Receiving Updates
+When a user creates an event, a post request is sent to the callback URL defined in the subscription.
+####Payload Example
+    {
+      "subscription": { "id": "50f54f5f5e74ef2873000006" },
+      "resource": "devices",
+      "event": "create",
+      "nonce": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+      "data": {
+         "uri": "http://api.lelylan.com/devices/5042344b95fc441000000001",
+         "id": "5042344b95fc441000000001",
+         "name": "Closet dimmer",
+         "type": { "uri": "http://api.lelylan.com/types/5042310470eda60a0000000d" },
+         "pending": false,
+         "created_at": "2012-09-01T16:00:32Z",
+         "updated_at": "2012-09-01T16:00:32Z",
+         "properties": [{
+            "uri": "http://api.lelylan.com/properties/50420c7e267ff51000000001",
+            "id": "50420c7e267ff51000000001",
+            "value": "on", "physical": "on" }],
+         "physical": {
+            "uri": "http://nodes.lelylan.com/mqtt/devices/5042205c70eda61000000003"
+         }
+      }
+    }
+
+
+
 
 ## Resources
 

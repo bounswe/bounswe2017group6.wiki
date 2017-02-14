@@ -6,7 +6,7 @@
 * [Mustafa Şişik](https://github.com/bounswe/bounswe2017group6/wiki/Mustafa-%C5%9Ei%C5%9Fik)
 * [Utku Alhan](https://github.com/bounswe/bounswe2017group6/wiki/Utku-Alhan)
 * [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2017group6/wiki/Muhammed-Fatih-Bal%C4%B1n)
-* Alperen Kürşat Özkan
+* [Alperen Kürşat Özkan](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Kürşat-Özkan)
 * [Emre Eren](https://github.com/bounswe/bounswe2017group6/wiki/Emre-Eren)
 * [Yusuf Hakan Kalaycı](https://github.com/bounswe/bounswe2017group6/wiki/Yusuf-Hakan-Kalayci)
 * [Berkay Kozan](https://github.com/bounswe/bounswe2017group6/wiki/Berkay-Kozan)

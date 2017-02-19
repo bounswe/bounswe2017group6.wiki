@@ -8,6 +8,9 @@
 * [Meeting Note #1](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)
 * [Meeting Note #2](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.02.2017)
 
+**Communication Plan**
+* [Communication Plan](https://github.com/bounswe/bounswe2017group6/wiki/Communication-Plan)
+
 **Members**
 * [Emre Eren](https://github.com/bounswe/bounswe2017group6/wiki/Emre-Eren)
 * [Muhammed Fatih Balın](https://github.com/bounswe/bounswe2017group6/wiki/Muhammed-Fatih-Bal%C4%B1n)

@@ -4,6 +4,9 @@
 **API Research**
 * [Lelylan API Research](https://github.com/bounswe/bounswe2017group6/wiki/Overview-of-Lelylan-API)
 
+**Project Requirements**
+* [Project Requirements](https://github.com/bounswe/bounswe2017group6/wiki/Project-Requirements)
+
 **Meeting Notes**
 * [Meeting Note #1](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)
 * [Meeting Note #2](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.02.2017)

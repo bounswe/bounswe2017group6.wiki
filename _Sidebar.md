@@ -8,7 +8,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2017group6/wiki/Project-Requirements)
 
 **Questions to Be Asked to the Customer**
-*[Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)
+* [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)
 
 **Meeting Notes**
 * [Meeting Note #1](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)

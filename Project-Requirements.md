@@ -60,8 +60,7 @@
     * 1.7.3.1. Groups shall have a name.
     * 1.7.3.2. Groups should have a short description.
     * 1.7.3.3. Groups should have foundation date.
-    * 1.7.3.4. Groups shall have an admin.
-    * 1.7.3.5. Groups shall have an image.
+    * 1.7.3.4. Groups shall have an image.
   * 1.7.4. Users shall be able to see the content of the group they signed. 
   * 1.7.5. Users shall be able to create events in group.
     * 1.7.5.1. Events shall have time and place.

@@ -1,107 +1,133 @@
-#  1. FUNCTIONAL REQUIREMENTS
- * 1.1. Admin Requirements
-  * 1.1.1. Admin shall be able to ban users permanently or temporarily.
-  * 1.1.2. Admin shall be able to delete contents.
-  * 1.1.3. Admin shall be able to edit contents.
-  * 1.1.4. Admin shall be able to delete groups.
-  * 1.1.5. Admin shall be able to see user’s informations without following.
- *  1.2. Tag Requirements
-  * 1.2.1. Users shall be able to add tags to their contents.
-  * 1.2.2. Users shall be able to use tags to search contents.
-  * 1.2.3. Users should be able to see the most popular tags at any time.
-  * 1.2.4. System shall be able to deduce relation between tags.
-  * 1.2.5. System shall be able to offer contents and groups to users with considering tags.
- * 1.3. Content Requirements
-  * 1.3.1. Users shall be able to share content under groups that they are part of.
-  * 1.3.2. Users may share content with text, videos, pictures, GIFs or any combination thereof.
-  * 1.3.3. Users shall be able to view the content of the groups that they are a part of.
-  * 1.3.4. Users shall be able to comment on the content in groups that they are a part of.
-  * 1.3.5. Users shall be able to view the content of other users that they follow.
-  * 1.3.6. The system shall order the content in order of recent activity.
-  * 1.3.7. Events
-    * 1.3.7.1 Users may create special content called “events”.
-    * 1.3.7.2. Users must specify the time for the event up to the exact day or days, and hours.
-    * 1.3.7.3. Users must specify the place for the event via a Google maps interface.
-  * 1.3.8. Users shall be able to edit the content that they share.
-  * 1.3.9. Users shall be able to delete the content that they share.
- * 1.4. Recommendation Requirements
-  * 1.4.1. The recommendation system shall be able to relate similar tags and offer content based on tags.
-  * 1.4.2. The recommendation system shall be able analyze people based on the groups they are part of and suggest similar groups accordingly.
-  * 1.4.3. The recommendation system shall be able to suggest similar people to follow each other based on their groups, the  content they share and the events they attend.
-  * 1.4.4. The recommendation system shall be able to offer events to users based on their past activities and profile.
-  * 1.4.5. The recommendation system shall be able to offer users other users, events and groups based on their location (e.g., most of the participants of a group might live in the same city).
- * 1.5. Search Requirements
-  * 1.5.1. Users shall be able to search for users, topics and tags.
-  * 1.5.2. The search system shall work semantically over topics, tags and content.
-  * 1.5.3. Users shall be able to do advanced search by filtering some specific conditions in terms of time, category(topic, member etc.), content type (video, photo) and according to who started the topic or posted the content. 
- * 1.6. User Requirements
-  * 1.6.1. Sign-up and Login
-    * 1.6.1.1. People who want to be a member of application shall be able to create new account by providing their username, e-mail and password.
-    * 1.6.1.2. Users with an account shall be able to log in by entering their usernames/e-mails and their passwords.ı
-    * 1.6.1.3. Users forgetting their passwords or usernames shall be able to reset their passwords or to learn their usernames via their e-mail addresses.
-  * 1.6.2. Users
-    * 1.6.2.1. Users shall be able to edit their personal pages.
-    * 1.6.2.2. Users shall be able to upload, view and like posts if it is allowed by user or group.
-    * 1.6.2.3. Users shall be able to follow other users(with their permission)
-    * 1.6.2.4. Users shall be able to create and join interest groups.
-    * 1.6.2.5. Users shall be able to seek for information, members and groups.
-    * 1.6.2.6. Users shall be able to comment on posts uploaded by others.
-    * 1.6.2.7. Users shall be able to provide semantic tags for community items.
-    * 1.6.2.8. Users shall be able to describe what information is visible to others.
+# Glossary
 
- * 1.7. Group Requirements
-  * 1.7.1. Group members shall have hierarchy levels
-    * 1.7.1.1. Groups shall have admins.
-    * 1.7.1.2. Admins shall be able to ban ill behaving users from group.
-  * 1.7.2. Groups shall have privacy levels.
-    * 1.7.2.1. Admins of a group shall be able to set privacy option.
-    * 1.7.2.2. Admins shall be able to invite other users to private groups.
-  * 1.7.3. Groups shall have specifications.
-    * 1.7.3.1. Groups shall have a name.
-    * 1.7.3.2. Groups should have a short description.
-    * 1.7.3.3. Groups should have foundation date.
-    * 1.7.3.4. Groups shall have an image.
-  * 1.7.4. Users shall be able to see the content of the group they signed. 
-  * 1.7.5. Users shall be able to create events in group.
-    * 1.7.5.1. Events shall have time and place.
-  * 1.7.6. Groups shall have posts.
-    * 1.7.6.1. Users shall be able to post messages in a group.
-    * 1.7.6.2. Groups should have Q/A section.
-    * 1.7.6.3. Users should be able to create polls in a group.
-    * 1.7.6.4. Users should be able to attach content to their posts.
-    * 1.7.6.5. Posts shall contain post date and name of the owner of the post.
-    * 1.7.6.6. Users shall be able to report posts with ill content.
-  * 1.7.7. A user in a group shall see some information about other users in a group.
-     * 1.7.7.1. A user shall have limited access to that information if is not a friend with other   user.
-  * 1.7.8. A user in a group should send personal message to other users in a group.
-     * 1.7.8.1. Users shall be able to change their privacy settings for message.
+* **System:** The software that can be used via the web and mobile applications.
+* **Guest:** A user of the system that has not authenticated themselves via logging in.
+* **User:** A registered user of the system that has logged in (for short notation, **user** refers to registered users, and **guest** refers to unauthenticated users).
+* **Profile Page:** A **user** page that contains general information about them, depending on how much they want to share. Has fields for name, occupation, company/school, date of birth, interested **tag**s, and additional personal information.
+* **Personal Feed Page:** A **user** page that the system provides to the **user** so that they can see recent activity of their **groups** and other **user**s that they **follow**.
+* **Follow:** To track other **user**s' activities.
+* **Group:** The interest group that users create and join to share content about a relevant interest.
+* **Post:** Any content shared in the group.
+* **Poll:** A special kind of **post** that contains a question and multiple choices. This can be interacted with by using one (or more, if allowed) of the choices.
+* **Event:** A special kind of **post**, referring to a real-world event, that has a specified time and place:
+* **Comment:** **User** responses to posts, or other previous **comment**s.
+* **Upvote/Downvote:** **User** feedback on **post**s that measure whether they like the content (upvote), or think it is irrelevant (downvote).
+* **Admin:** The general moderator of a group. The first **admin** is the founder of the group, who can share this right with other **user**s.
+* **Flag:** The activity that a **user** undertakes when they feel a **post** or **comment** constitutes ill behaviour or is against the group rules.
+* **FAQ/Rules Section:** A part of the **group**, which is always displayed, that contains general rules regarding **post**s, and/or frequently asked questions.
+* **Tag:** A keyword that is assigned to content, so that content may be matched.
+* **Recommendation:** The **system**'s way of identifying relevant content that a certain **user** might find interesting.
 
 
-# 2. NON-FUNCTIONAL REQUIREMENTS
- * 2.1. Availability
-  * 2.1.1. The system should involve android application and website that allows users to enter the system from pc, smart phones and tablets.
-  * 2.1.2. The Android application should be available for smartphones and tablets.
+# Requirements
+
+##  1. Functional Requirements
+* 1.1. User Requirements
+  * 1.1.1. Sign-up and Login
+    * 1.1.1.1. People who want to be a member of application shall be able to create new account by providing their username, e-mail and password.
+    * 1.1.1.2. Users with an account shall be able to log in by entering their usernames/e-mails and their passwords.
+    * 1.1.1.3. Users forgetting their passwords or usernames shall be able to reset their passwords or to learn their usernames via their e-mail addresses.
+  * 1.1.2. User Activity
+    * 1.1.2.1. Users shall be able to edit their personal pages.
+    * 1.1.2.2. Users shall be able to view other users' personal pages.
+    * 1.1.2.3. Users shall be able to create and join interest groups.
+    * 1.1.2.4. Users shall be able to search for information, members and groups.
+    * 1.1.2.5. Users shall be able to follow other users.
+      * 1.1.2.5.1. Users shall be able to see the public content shared by other users they follow, if the content is in a public group.
+    * 1.1.2.6. Users shall be able to provide semantic tags for community items.
+    * 1.1.2.7. Users shall be able to specify what information is visible to others via privacy settings.
+    * 1.1.2.8. Users shall be able to send private messages to other users, if the other user allows it in their privacy settings.
+       * 1.1.2.8.1. Users shall be able to specify their privacy settings to be able to receive private messages from all users, users in certain groups, or none at all.
+    * 1.1.2.9. The system shall provide a personal feed page for users, containing recent activity of their groups and followed users.
+  * 1.1.3. Guest Activity
+    * 1.1.3.1. Guests shall be able to use the search functionality for groups and people.
+    * 1.1.3.2. Guests shall be able to view public groups.
+    * 1.1.3.3. Guests shall be able to view public user profiles.
+* 1.2. Group Requirements
+  * 1.2.1. Group members shall have hierarchy levels.
+    * 1.2.1.1. Groups shall have admins (see Admin Requirements below for details).
+  * 1.2.2. Groups shall have privacy levels.
+    * 1.2.2.1. Admins of a group shall be able to set privacy option.
+    * 1.2.2.2. Admins shall be able to invite other users to private groups.
+  * 1.2.3. Groups shall have specifications.
+    * 1.2.3.1. Groups shall have a name.
+    * 1.2.3.2. Groups should have a short description.
+    * 1.2.3.3. Groups should have foundation date.
+    * 1.2.3.4. Groups shall have an image, of the .jpg, .bmp or .png formats.
+  * 1.2.4. Users shall be able to see the content of the group they are a part of.
+  * 1.2.5. Groups shall have posts.
+   * 1.2.5.1. Users shall be able to post messages in a group.
+     * 1.2.5.1.1. Posts shall contain the post date and name of the owner of the post.
+     * 1.2.5.1.2. Users shall be able to supplement their posts via videos linked from YouTube.
+     * 1.2.5.1.3. Users shall be able to supplement their posts via images of .jpeg, .png, .gif, .bmp formats.
+     * 1.2.5.1.4. Users shall be able to supplement their posts via documents of .txt, .doc or .pdf formats.
+   * 1.2.5.2. Users shall be able to delete or edit the posts that they have shared.
+   * 1.2.5.3. Users shall be able to create events in group.
+     * 1.2.5.3.1. Users shall be able to specify the time of the event up to the dates, and hour(s) if necessary.
+     * 1.2.5.3.2. Users shall be able to specify the place of the event via a Google Maps interface.
+   * 1.2.5.4. Users shall be able to post polls.
+     * 1.2.5.4.1. Users shall be able to vote on polls.
+     * 1.2.5.4.2. Users shall be able to view the current results of the poll after they have voted.
+   * 1.2.5.5. Users shall be able to interact with posts in groups.
+     * 1.2.5.5.1. Users shall be able to upvote/downvote (or equivalent) posts.
+     * 1.2.5.5.2. Users shall be able to comment on posts.
+     * 1.2.5.5.3. Users shall be able to delete or edit their comments.
+     * 1.2.5.5.4. Users shall be able to flag posts with ill content.
+  * 1.2.6. The system shall list posts in groups in order of recent activity.
+  * 1.2.7. Groups shall have a Rules/FAQ section.
+  * 1.2.8. The system shall be able to merge two groups if the admins agree to it.
+* 1.3. Admin Requirements
+  * 1.3.1. The system shall make the founder of a group the Admin.
+  * 1.3.2. The system shall provide admins with a special "Control Panel" page.
+    * 1.3.2.1. The Control Panel page shall include flagged posts for ill behaviour.
+    * 1.3.2.2. The Control Panel page shall allow admins to appoint other admins.
+    * 1.3.2.3. The Control Panel page shall include a list of banned users.
+    * 1.3.2.4. The Control Panel page shall allow admins to edit the Rules/FAQ section of the groups.
+    * 1.3.2.5. The Control Panel page shall include merge requests from other groups' admins.
+  * 1.3.3. Admins shall be able to ban users permanently or temporarily from their respective groups.
+  * 1.3.4. Admins shall be able to delete contents of other users.
+  * 1.3.5. Admins shall be able to edit contents of other users.
+  * 1.3.6. Admins shall be able to merge their groups with other groups.
+* 1.4. Tag Requirements
+  * 1.4.1. Users shall be able to add tags to their contents.
+  * 1.4.2. Users shall be able to use tags to search contents.
+  * 1.4.3. Users should be able to see the most popular tags at any time.
+* 1.5. Recommendation Requirements
+  * 1.5.1. The recommendation system shall be able to relate similar tags and offer content based on tags.
+  * 1.5.2. The recommendation system shall be able analyze people based on the groups they are part of and suggest similar groups accordingly.
+  * 1.5.3. The recommendation system shall be able to suggest similar people to follow each other based on their groups, the content they share and the events they attend.
+  * 1.5.4. The recommendation system shall be able to offer events to users based on their past activities and profile.
+  * 1.5.5. The recommendation system shall be able to offer users other users, events and groups based on their location (e.g., most of the participants of a group might live in the same city).
+* 1.6. Search Requirements
+  * 1.6.1. Users shall be able to search for users, groups, posts and tags.
+  * 1.6.2. The search system shall work semantically over groups, posts and tags.
+  * 1.6.3. Users shall be able to do advanced search.
+    * 1.6.3.1. Users may specify the group they are searching in, or choose to search the whole (public parts of) the system.
+    * 1.6.3.2. Users may filter results for a specific time interval (last hour, 8 hours, last day, last week, last month) in their search.
+    * 1.6.3.3. Users may filter results by whether the content they search for contained videos, photos, documents, or none.
+    * 1.6.3.4. Users may filter results by other user names (whether that user shared or commented on the content).
+    * 1.6.3.5. Users may filter results by type (post, event or poll).
+
+## 2. Non-functional Requirements
+* 2.1. Availability
+  * 2.1.1. The system should have a Web application which supports the latest version of Firefox (currently 51.0.1).
+  * 2.1.2. The system should have an Android application which supports the latest version of Android operating system (currently Android 7 Nougat).
   * 2.1.3. A Firefox plugin should be created that enables users to create visual annotations.
- * 2.2. Security
-  * 2.2.1. The system should protect user information, passwords and database.
-  * 2.2.2. The system should create Google Captcha to users occasionally to prevent the website from spams and abuses
-  * 2.2.3. The system shall be able to support Hypertext Transfer Protocol 
- * 2.3. Reliability and Back-ups
-  * 2.3.1. The system can recover itself to its last status as soon as it crashes.
-  * 2.3.2. Database should be stored in a period of time in order to prevent data loss.
-  * 2.3.3. There should be a maximum amount of users that can log-in simultaneously 
- * 2.4. Performance
-  * 2.4.1. The system shall respond users in at most 5 seconds.
-  * 2.4.2. The system shall have high throughput(rate of processing work)
-  * 2.4.3. The system shall have high bandwidth
-  * 2.4.4. The system shall response in a short time for data transferring
- * 2.5. Maintainability
+    * 2.1.3.1 The annotations should follow the W3C Web Annotation Model standard.
+* 2.2. Security
+  * 2.2.1. The system should protect user information and passwords in the database via SHA-256 encryption.
+  * 2.2.2. The system should use Google Captcha to verify users occasionally to prevent the website from spams and abuses.
+  * 2.2.3. The system shall be able to support Hypertext Transfer Protocol. 
+* 2.3. Reliability and Back-ups
+  * 2.3.1. The system shall be able to recover itself to its last known status after a crash within 5 minutes of coming online.
+  * 2.3.2. The system shall do weekly full back-ups, and daily differential back-ups.
+  * 2.3.3. The system shall support up to 500 simultaneous users.
+* 2.4. Performance
+  * 2.4.1. The system shall respond to users in at most 5 seconds.
+* 2.5. Maintainability
   * 2.5.1. The system shall support previous version for 6 months.
-  * 2.5.2. The system shall prevent unexpected breakdowns
-  * 2.5.3. The system shall meet new requirements
-  * 2.5.4. The system make future maintenance easier.
- * 2.6. Database
-  * 2.6.1. The database system shall have administrators
-  * 2.6.2. Database tables shall be able to change any time without no error
+* 2.6. Database
+  * 2.6.1. The database system shall have administrators.
+  * 2.6.2. Database tables shall be able to change any time with error-checking to prevent error.
 
   

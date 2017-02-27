@@ -22,6 +22,7 @@ On the middle there are posts that user wrote to groups.
 [![User Homepage](http://i.hizliresim.com/YDM3yZ.png)](http://hizliresim.com/YDM3yZ)
 --
 ##Admin Control Panel
+[![image](http://i.hizliresim.com/DPEko1.png)](http://hizliresim.com/DPEko1)
 --
 ##Guest timeline
 

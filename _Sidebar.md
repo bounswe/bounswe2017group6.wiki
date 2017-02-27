@@ -7,6 +7,9 @@
 **Project Requirements**
 * [Project Requirements](https://github.com/bounswe/bounswe2017group6/wiki/Project-Requirements)
 
+**Mockups**
+* [Web Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Web-Mockups)
+
 **Questions to Be Asked to the Customer**
 * [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)
 

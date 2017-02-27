@@ -1,4 +1,4 @@
-
+![Group Timeline](<a href="http://hizliresim.com/ZZAr6A"><img src="http://i.hizliresim.com/ZZAr6A.jpg"></a>)
 ##Sign-up & Login
 
 The sign-up and login page includes our slogan and a picture, giving the user the a rough idea about the website. On this page, the user can login, or if they don't already have an account, they can just create one. The user is presented two options as to the sign up process. They can either classically sign-up by entering a name, e-mail address etc. or sign-up & login via a social media account.

@@ -13,9 +13,9 @@ The profile page includes profile picture and e-mail of the user on the top. Bel
 ![](http://i.hizliresim.com/P0YRXO.png)
 
 ##Group timeline
---
+[![image](http://i.hizliresim.com/dPoWOD.png)](http://hizliresim.com/dPoWOD)
 ##User Homepage
---
+![](http://i.hizliresim.com/P0pYlO.png)
 ##Admin Control Panel
 --
 ##Guest timeline

@@ -9,6 +9,7 @@
 
 **Mockups**
 * [Web Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Web-Mockups)
+* [Mobile Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Mobile-Mockups)
 
 **Questions to Be Asked to the Customer**
 * [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)

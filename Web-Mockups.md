@@ -23,7 +23,7 @@ On the middle there are posts that user wrote to groups.
 ##Admin Control Panel
 --
 ##Guest timeline
-![Guest Timeline](http://i.hizliresim.com/DP8Lz3.png)
+![Guest Timeline](http://i.hizliresim.com/4PD2Yp.png)
 --
 ##Search and Results
 ![Search and Results](http://i.hizliresim.com/gqnzlZ.png) 

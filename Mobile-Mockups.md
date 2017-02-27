@@ -20,8 +20,10 @@ The profile page includes profile picture and e-mail of the user on the top. Bel
 ![](http://i.hizliresim.com/P0YRXO.png)
 
 ##Group timeline
+The group timeline includes the standart search, homepage, groups and events buttons. In the middle, there is a big picture of the group, with some information about the group. Below that, the user can make new entries, using this tool. There are contents from past below it. The user can scroll down and click "Load more..." to see older posts.
 [![image](http://i.hizliresim.com/dPoWOD.png)](http://hizliresim.com/dPoWOD)
 ##User Homepage
+The user homepage includes the standart search, homepage, groups and events buttons. Then, there are posts, which are sent from the users, whom the user follows. These posts may be events, entries or links. There is also "suggested groups" between posts. The user has to see them, if he/she wants to go beyond it. The user can go beyond and see older posts via "Load more..." button.
 ![](http://i.hizliresim.com/P0pYlO.png)
 ##Admin Control Panel
 --

@@ -15,7 +15,7 @@ On the middle there are posts that user wrote to groups.
 
 ##Group timeline
 --
-![Group timeline](http://i.hizliresim.com/ZZAr6A.png)
+![Group timeline](<a href="http://hizliresim.com/ZZAr6A"><img src="http://i.hizliresim.com/ZZAr6A.jpg"></a>)
 ##User Homepage
 --
 ##Admin Control Panel

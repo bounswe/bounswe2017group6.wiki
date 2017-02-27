@@ -19,5 +19,13 @@ The profile page includes profile picture and e-mail of the user on the top. Bel
 ##Admin Control Panel
 --
 ##Guest timeline
---
+
+The guest timeline page includes sign up and log in buttons at the top for the people who wants to look more closely to the timeline or search results and make comments. Below these log in and sign up buttons, there will be an search bar(in first picture there are no search action, just showing the timeline for guest in general) and the latest posts that users posted. If the guest wants to surf in the timeline more, "Load More..." button uploads the olders post to the screen.
+
+![](http://i.hizliresim.com/YDM5ED.png)
+
+When the guest wants to make search with the keywords, the nearest keywords will show up below the search bar, the guest will choose the desired keyword and the results will show up the screen.
+
+![](http://i.hizliresim.com/z3gELB.png)
+
 ##Search Results

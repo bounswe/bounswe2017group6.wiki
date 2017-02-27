@@ -22,6 +22,7 @@ On the middle there are posts that user wrote to groups.
 [![User Homepage](http://i.hizliresim.com/YDM3yZ.png)](http://hizliresim.com/YDM3yZ)
 --
 ##Admin Control Panel
+The admin control panel contains the posts that are reported by users in group because they have ill content. Admin can take action about this post from this page. There is also member list of the group to organize the members(make a user admin or ban him/her from the group). Page also contain membership requests to group.
 [![image](http://i.hizliresim.com/DPEko1.png)](http://hizliresim.com/DPEko1)
 --
 ##Guest timeline

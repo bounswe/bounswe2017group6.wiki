@@ -24,8 +24,8 @@ The guest timeline page includes sign up and log in buttons at the top for the p
 
 ![](http://i.hizliresim.com/YDM5ED.png)
 
+##Search Results
+
 When the guest wants to make search with the keywords, the nearest keywords will show up below the search bar, the guest will choose the desired keyword and the results will show up the screen.
 
 ![](http://i.hizliresim.com/z3gELB.png)
-
-##Search Results

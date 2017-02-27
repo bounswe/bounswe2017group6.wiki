@@ -25,4 +25,5 @@ On the middle there are posts that user wrote to groups.
 ##Guest timeline
 ![Guest Timeline](http://i.hizliresim.com/DP8Lz3.png)
 --
-##Search Results
+##Search and Results
+![Search and Results](http://i.hizliresim.com/gqnzlZ.png) 

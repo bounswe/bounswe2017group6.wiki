@@ -23,7 +23,13 @@ On the middle there are posts that user wrote to groups.
 ##Admin Control Panel
 --
 ##Guest timeline
+
+Guest timeline aims to show users who are not registered the website how the website works and popular events and entries created in there. 
+
 ![Guest Timeline](http://i.hizliresim.com/JaXrnB.png)
 --
 ##Search and Results
+
+Search and Results page includes popular tags on the related term. Users may access what they are looking for and relevant people-place or organizations.
+
 ![Search and Results](http://i.hizliresim.com/gqnzlZ.png) 

@@ -27,7 +27,8 @@ The user homepage includes the standart search, homepage, groups and events butt
 ![](http://i.hizliresim.com/P0pYlO.png)
 ##Admin Control Panel
 
-http://i.hizliresim.com/69QQnN.png
+
+![](http://i.hizliresim.com/69QQnN.png)
 ##Guest timeline
 
 The guest timeline page includes sign up and log in buttons at the top for the people who wants to look more closely to the timeline or search results and make comments. Below these log in and sign up buttons, there will be an search bar(in first picture there are no search action, just showing the timeline for guest in general) and the latest posts that users posted. If the guest wants to surf in the timeline more, "Load More..." button uploads the older posts to the screen.

@@ -27,9 +27,9 @@ The user homepage includes the standart search, homepage, groups and events butt
 ![](http://i.hizliresim.com/P0pYlO.png)
 ##Admin Control Panel
 Admin control panel has three main parts first is groups members, the second is member request and third is reported posts from users, In this panel admin can see all members and search a member in memberlist. In addition to this, admin can also control the membership request for the group by approving or rejecting. The other function of admin for this panel is deleting or approving reported posts from user.
-1. The members area in the first section has some members and after clicked "Load More" button all members can be shown below sample members.
-2. The membership request part is a slider part, admin can slide over this section and can see all request.
-3. The reported posts section is also slider and admin can user this area such as membership request area.
+The members area in the first section has some members and after clicked "Load More" button all members can be shown below sample members.
+The membership request part is a slider part, admin can slide over this section and can see all request.
+The reported posts section is also slider and admin can user this area such as membership request area.
 
 ![](http://i.hizliresim.com/69QQnN.png)
 ##Guest timeline

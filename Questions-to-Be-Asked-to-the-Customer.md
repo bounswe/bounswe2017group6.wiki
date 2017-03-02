@@ -1,3 +1,13 @@
+### 02.03.2017
+
+1. What should the user be able to annotate, exactly?
+
+2. How should we allow the user to define templates? Is sharing a template a subset of creating a post?
+
+3. Will comments on posts be allowed? Should we keep a separate page for posts (like Reddit) or should comments be under the post on the group's main page (like Facebook?) 
+
+### 20.02.2017
+
 1.Will there be communication between groups (like debate)?
 
 2.How will the moderator system be like? Will the moderator establish the group and distribute the same authority to the group members (like Reddit, WhatsApp)?

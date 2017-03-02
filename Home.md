@@ -1,6 +1,6 @@
 #Welcome to the bounswe2017group6 wiki!
 
-#Team Members:
+#Team Members
 
 * [Yağmur Ceren Dardağan](https://github.com/bounswe/bounswe2017group6/wiki/Ya%C4%9Fmur-Ceren-Darda%C4%9Fan)
 * [Mustafa Şişik](https://github.com/bounswe/bounswe2017group6/wiki/Mustafa-%C5%9Ei%C5%9Fik)
@@ -14,7 +14,7 @@
 * [Ahmet Ozan Tatlısu](https://github.com/bounswe/bounswe2017group6/wiki/Ahmet-Ozan-Tatlisu)
 * [Alperen Yakut](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Yakut)
 
-#Meeting Notes:
+#Meeting Notes
 * [12.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)
 * [16.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.02.2017)
 * [23.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-23.02.2017)

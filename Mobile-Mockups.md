@@ -17,7 +17,15 @@ The login page includes the logo of the app at the top, below this there are "Si
 
 The profile page includes profile picture and e-mail of the user on the top. Below the this brief information,on the left there are groups that the user joined and on the right there are upcoming events that is marked as going and dates of those events. The user's post are at the below and by scrolling down he/she can display old posts.
 
-![](http://i.hizliresim.com/P0YRXO.png)
+![](http://i.hizliresim.com/4Pkb70.png)
+
+##Follow
+
+The user profile before following includes profile picture and the personal information that the user gives a permission. It is similar to the user profile in general timeline  and other pages (photos,events etc.)can be shown only with permission. After permission, all the hidden timeline and other pages will be shown to the follower.
+
+![](http://i.hizliresim.com/gqA8l2.png)
+
+
 
 ##Group timeline
 The group timeline includes the standart search, homepage, groups and events buttons. In the middle, there is a big picture of the group, with some information about the group. Below that, the user can make new entries, using this tool. There are contents from past below it. The user can scroll down and click "Load more..." to see older posts.
@@ -36,10 +44,10 @@ The reported posts section is also slider and admin can user this area such as m
 
 The guest timeline page includes sign up and log in buttons at the top for the people who wants to look more closely to the timeline or search results and make comments. Below these log in and sign up buttons, there will be an search bar(in first picture there are no search action, just showing the timeline for guest in general) and the latest posts that users posted. If the guest wants to surf in the timeline more, "Load More..." button uploads the older posts to the screen.
 
-![](http://i.hizliresim.com/YDM5ED.png)
+![](http://i.hizliresim.com/m3z1v2.png)
 
 ##Search Results
 
 When the guest wants to make search with the keywords, the nearest keywords will show up below the search bar, the guest will choose the desired keyword and the results will show up the screen.
 
-![](http://i.hizliresim.com/z3gELB.png)
+![](http://i.hizliresim.com/7qbMRr.png)

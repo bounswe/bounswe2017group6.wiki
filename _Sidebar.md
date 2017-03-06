@@ -12,7 +12,7 @@
 * [Mobile Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Mobile-Mockups)
 
 **Use Case Diagram and Scenarios**
-*[Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2017group6/wiki/Use-Case-Diagram-and-Scenarios)
+* [Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2017group6/wiki/Use-Case-Diagram-and-Scenarios)
 
 **Questions to Be Asked to the Customer**
 * [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)

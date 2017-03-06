@@ -2,7 +2,7 @@
 
 The sign-up and login page includes our slogan and a picture, giving the user  a rough idea about the website. On this page, the user can login, or if they don't already have an account, they can just create one. The user is presented two options as to the sign up process. They can either classically sign-up by entering a name, e-mail address etc. or sign-up & login via a social media account.
 
-![Sign-up & Login](http://i.hizliresim.com/vbQkrr.png) 
+[![Signup and Login](http://i.hizliresim.com/Egq50z.png)](http://hizliresim.com/Egq50z)
 
 
 ##2. User Profile

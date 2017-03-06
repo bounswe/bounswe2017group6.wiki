@@ -24,7 +24,7 @@ User home page includes a timeline in the middle and it stores last posts from p
 --
 ##5. Admin Control Panel
 The admin control panel contains the posts that are reported by users in group because they have ill content. Admin can take action about this post from this page. There is also member list of the group to organize the members(make a user admin or ban him/her from the group). Page also contain membership requests to group.
-[![image](http://i.hizliresim.com/DPEko1.png)](http://hizliresim.com/DPEko1)
+[![image](http://i.hizliresim.com/7qbMLL.png)](http://hizliresim.com/7qbMLL)
 --
 ##6. Guest timeline
 

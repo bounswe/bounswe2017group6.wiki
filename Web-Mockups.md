@@ -12,13 +12,15 @@ On the middle there are posts that user wrote to groups.
 
 ![User profile](http://i.hizliresim.com/O0Z7L0.png)
 
-##3. Group timeline
-[![Group Timeline](http://i.hizliresim.com/8MkmO7.png)](http://hizliresim.com/8MkmO7)
+##3. Group Timeline
+Group timeline page includes a group timeline in the middle and it stores last posts. On the left there is a navigation bar that stores links to other pages. Also, on the left there is a list of members of this group. On the right there are a calendar showing upcoming events and a list of similar groups to this group.
+[![Group Timeline](http://i.hizliresim.com/1LkM0N.png)](http://hizliresim.com/1LkM0N)
 --
 
 
 ##4. User Homepage
-[![User Homepage](http://i.hizliresim.com/YDM3yZ.png)](http://hizliresim.com/YDM3yZ)
+User home page includes a timeline in the middle and it stores last posts from pages subscribed by user. Timeline also has suggested groups sections as well. On the left there is a navigation bar that stores links to other pages. On the right there is a calendar showing upcoming events.
+[![User Homepage](http://i.hizliresim.com/Ly410Z.png)](http://hizliresim.com/Ly410Z)
 --
 ##5. Admin Control Panel
 The admin control panel contains the posts that are reported by users in group because they have ill content. Admin can take action about this post from this page. There is also member list of the group to organize the members(make a user admin or ban him/her from the group). Page also contain membership requests to group.

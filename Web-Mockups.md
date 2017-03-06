@@ -47,4 +47,4 @@ Users may create groups with this page. Each users shall be able to create group
 
 Search and Results page includes popular tags on the related term. Users may access what they are looking for and relevant people-place or organizations.
 
-![Search and Results](http://i.hizliresim.com/gqnzlZ.png) 
+[![Search and Results](http://i.hizliresim.com/qblPad.png)](http://hizliresim.com/qblPad)

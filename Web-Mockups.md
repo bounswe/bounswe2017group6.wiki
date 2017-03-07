@@ -41,9 +41,11 @@ Users may create groups with this page. Each users shall be able to create group
 ![Group Creation](http://i.hizliresim.com/ojZr62.png)
 
 ##8. Template Creation
+Admin can create templates for different type of entries. 
 [![Template](http://i.hizliresim.com/9Q5Lm8.png)](http://hizliresim.com/9Q5Lm8)
 --
 ##9. Content Creation
+Users can create content according to templates designed for it.
 [![Content](http://i.hizliresim.com/M0yJd9.png)](http://hizliresim.com/M0yJd9)
 --
 ##10. Search and Results

@@ -29,10 +29,10 @@ The user profile before following includes profile picture and the personal info
 
 ##Group timeline
 The group timeline includes the standart search, homepage, groups and events buttons. In the middle, there is a big picture of the group, with some information about the group. Below that, the user can make new entries, using this tool. There are contents from past below it. The user can scroll down and click "Load more..." to see older posts.
-[![image](http://i.hizliresim.com/dPoWOD.png)](http://hizliresim.com/dPoWOD)
+![](http://i.hizliresim.com/br2DJm.png)
 ##User Homepage
 The user homepage includes the standart search, homepage, groups and events buttons. Then, there are posts, which are sent from the users, whom the user follows. These posts may be events, entries or links. There is also "suggested groups" between posts. The user has to see them, if he/she wants to go beyond it. The user can go beyond and see older posts via "Load more..." button.
-![](http://i.hizliresim.com/P0pYlO.png)
+![](http://i.hizliresim.com/dP23kp.png)
 ##Admin Control Panel
 Admin control panel has three main parts first is groups members, the second is member request and third is reported posts from users, In this panel admin can see all members and search a member in memberlist. In addition to this, admin can also control the membership request for the group by approving or rejecting. The other function of admin for this panel is deleting or approving reported posts from user.
 The members area in the first section has some members and after clicked "Load More" button all members can be shown below sample members.
@@ -51,3 +51,9 @@ The guest timeline page includes sign up and log in buttons at the top for the p
 When the guest wants to make search with the keywords, the nearest keywords will show up below the search bar, the guest will choose the desired keyword and the results will show up the screen.
 
 ![](http://i.hizliresim.com/7qbMRr.png)
+
+##Group Creation
+
+Group creation page prompts the necessary information from the user, such as name, description, icon, tags and settings of this group. User can write and choose whatever they want. They can create group through this page.
+
+![](http://i.hizliresim.com/X0okL5.png)

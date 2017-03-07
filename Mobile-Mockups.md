@@ -56,4 +56,4 @@ When the guest wants to make search with the keywords, the nearest keywords will
 
 Group creation page prompts the necessary information from the user, such as name, description, icon, tags and settings of this group. User can write and choose whatever they want. They can create group through this page.
 
-![](http://i.hizliresim.com/X0okL5.png)
+![](http://i.hizliresim.com/7qbgvl.png)

@@ -12,4 +12,6 @@ I like sports such as water polo and volleybal, I wish I could learn to be a DJ 
 #Contact 
 Phone Number: +905512362293
 
-Email Adress: kursat.ozkan@boun.edu.tr
+Email Adress: 
+alperenkozkan@gmail.com
+kursat.ozkan@boun.edu.tr

@@ -14,6 +14,7 @@
 **Use Case Diagram and Scenarios**
 * [Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2017group6/wiki/Use-Case-Diagram-and-Scenarios)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group6/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2017group6/wiki/Class-Diagram)
 
 **Questions to Be Asked to the Customer**
 * [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)

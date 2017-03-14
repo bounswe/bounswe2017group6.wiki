@@ -1,1 +1,1 @@
-[https://drive.google.com/open?id=0B3PcbcJtqU_7ZTdrSWFYSWlGLXM]
+![Class Diagram](https://github.com/bounswe/bounswe2017group6/blob/master/Class%20Diagram.png)

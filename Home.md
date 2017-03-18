@@ -1,4 +1,4 @@
-# Welcome to the bounswe2017group6 wiki!
+## Welcome to the bounswe2017group6 wiki!
 
 # Team Members
 

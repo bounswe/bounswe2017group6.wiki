@@ -6,4 +6,4 @@ As the parts of the code finalize, tests to verify correctness of the core featu
 - Testing of all the features to ensure they are functioning.
 
 # Due date
-...
+The planned due date is 15.12.2017

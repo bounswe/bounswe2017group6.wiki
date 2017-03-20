@@ -34,7 +34,7 @@
 * [Meeting Note #6](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.03.2017)
 
 **Project Plan**
-*[Project Plan](https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan)
 
 **Communication Plan**
 * [Communication Plan](https://github.com/bounswe/bounswe2017group6/wiki/Communication-Plan)

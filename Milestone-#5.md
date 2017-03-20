@@ -1,6 +1,6 @@
 # Objectives
 
-The main objective of this milestone is preparing a well presentation after project design and implementation is finished. The presentation must be able to indicate all feature that the project has and all the requirements that are wanted from customer.
+The main objective of this milestone is preparing a well presentation after project design and implementation is finished. The presentation must be able to indicate all features that the project has and all the requirements that are wanted by customer.
 
 #  Deliverables
 * A demo of the Web Application

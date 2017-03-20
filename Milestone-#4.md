@@ -1,0 +1,8 @@
+# Objectives
+As the parts of the code finalize, tests to verify correctness of the core features of frontend, backend and android application are to be prepared and applied. The main objective of this milestone is the debugging of the code until all the tests are passed.
+
+# Deliverables
+Tests and a more reliable code base in terms of bugs.
+
+# Due date
+...

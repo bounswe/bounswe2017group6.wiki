@@ -21,6 +21,7 @@
 
 **Milestones**
 * [Milestone #3](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-3)
+* [Milestone #4](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-4)
 * [Milestone #5](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-%235)
 
 **Meeting Notes**

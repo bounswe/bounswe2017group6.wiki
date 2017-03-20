@@ -19,6 +19,10 @@
 **Questions to Be Asked to the Customer**
 * [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)
 
+**Milestones**
+* [Milestone #3](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-3)
+
+
 **Meeting Notes**
 * [Meeting Note #1](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)
 * [Meeting Note #2](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.02.2017)

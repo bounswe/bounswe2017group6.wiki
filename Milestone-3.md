@@ -4,7 +4,7 @@ The main objective of this milestone is preparing a implementation design accord
 
 #  Deliverables
 
-A demo of our website  and android application will be created. Common sources that user can access will be shown to customer. A list of works shown below will be done.
+All class implementations that's been listed on class diagram will be created and filled with required functions  using java. A short demo  and android application will be created. Common sources that user can access will be shown to customer. A list of works shown below will be done.
 
 Using a server (Amazon etc.)
 Git connections

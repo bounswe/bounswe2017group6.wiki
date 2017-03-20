@@ -20,6 +20,7 @@
 * [Questions to Be Asked to the Customer](https://github.com/bounswe/bounswe2017group6/wiki/Questions-to-Be-Asked-to-the-Customer)
 
 **Milestones**
+* [Milestone #1](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-1)
 * [Milestone #3](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-3)
 * [Milestone #4](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-%234)
 * [Milestone #5](https://github.com/bounswe/bounswe2017group6/wiki/Milestone-%235)

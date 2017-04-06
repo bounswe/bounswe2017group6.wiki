@@ -27,5 +27,6 @@ Attendants: Everyone in the team
 * Updating sequence diagram.
 * Adding mockup for annotation.
 * Starting initial version of API.
+* Writing project description.
 
 

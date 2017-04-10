@@ -1,4 +1,4 @@
-##Login page
+## Login page
 **Actor**: Guest
 
 **Goal**: Login to System
@@ -13,7 +13,7 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/4d7044e5-3600-4f45-8b3e-3a366d1e31de/image.png)
 
-##Sign Up page
+## Sign Up page
 **Actor**: Guest
 
 **Goal**: Register to System
@@ -62,7 +62,7 @@
 [![image](http://i.hizliresim.com/W01QDq.png)](http://hizliresim.com/W01QDq)
 
 
-##Group Search
+## Group Search
 
 **Actor**: User
 
@@ -76,9 +76,9 @@
 
 * User can see the groups that matches the search keywords and tags.
 
-[![image](http://i.hizliresim.com/ldvWPb.png)](http://hizliresim.com/ldvWPb)
+[![image](http://i.hizliresim.com/p02Y3L.png)](http://hizliresim.com/p02Y3L)
 
-##Content Tagging
+## Content Tagging
 
 **Actor**: Registered User
 
@@ -92,4 +92,4 @@
 
 * User can add tag for any content.
 
-[![image](http://i.hizliresim.com/ojrkqk.png)](http://hizliresim.com/ojrkqk)
+[![image](http://i.hizliresim.com/kb0Yzm.png)](http://hizliresim.com/kb0Yzm)

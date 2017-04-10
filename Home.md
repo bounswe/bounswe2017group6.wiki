@@ -21,3 +21,4 @@
 * [02.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-02.03.2017)
 * [09.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-09.03.2017)
 * [16.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.03.2017)
+* [06.04.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-06.04.2017)

@@ -1,4 +1,4 @@
-#MEETING NOTE 3
+# MEETING NOTE 3
 
 Date: 23.02.2017 - Thursday
 
@@ -8,15 +8,15 @@ Location: BM Lounge
 
 Attendants: Everyone in the team
 
-##Agenda
+## Agenda
 * Learning general knowledge about Mock-Up
 * Discussing customer feedback about requirements and communication plan
  
-##Actions
+## Actions
 * Deciding on mock-up creation platform -[NinjaMock](https://ninjamock.com)
 * Dividing mock-ups into sub-pages and distributing among the team members
  
-##ToDos
+## ToDos
 * Creating mock-ups till 26.02.2017 9pm
     * Sign-up, login (web)-> Fatih
     * Sign-up, login (mobile) -> Alperen

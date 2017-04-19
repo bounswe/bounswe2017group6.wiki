@@ -12,6 +12,7 @@
 * [Mobile Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Mobile-Mockups)
 
 **Use Case Diagram and Scenarios**
+* [Use Cases](https://github.com/bounswe/bounswe2017group6/wiki/Use-Cases)
 * [Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2017group6/wiki/Use-Case-Diagram-and-Scenarios)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group6/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2017group6/wiki/Class-Diagram)

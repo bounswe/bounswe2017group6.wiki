@@ -151,7 +151,7 @@ The post/comment will be shared with the entered tags.
 
 # Use Case 8
 
-**Actor:**User.
+**Actor:** User.
 
 **Goal:** To delete/edit comments or posts.
 

@@ -173,40 +173,67 @@ Comments or posts will be deleted or will be edited and posted with revised vers
 
 # Use Case 9
 
-**Actor:**
+**Actor:** Guest.
 
-**Goal:**
+**Goal:** To register to the InterestHub.
 
-**Precondition:**
+**Precondition:** none
 
 **Steps:** 
 
+**1.** Guest enters the homepage. 
+
+**2.** Guest fills the registration form.
+
+**3.** Guest clicks "sign-up" button.
+
+**4.** Guest receives a confirmation e-mail.
+
+**5.** Guest confirms his/her e-mail address.
+
 **Postcondition:**
+
+A new account is created and registered to the system.
 
 # Use Case 10
 
-**Actor:**
+**Actor:** Moderator
 
-**Goal:**
+**Goal:** To kick a member from a group permanently.
 
-**Precondition:**
+**Precondition:** Actor and the member must be in the same group. The member should have a post, which is reported by other members of the group.
 
 **Steps:** 
 
+**1.** Moderator sees the reported posts in the group. 
+
+**2.** Moderator chooses the owner of a reported post to ban.
+
+**3.** Moderator enters the reason of the ban, this reason will be attached to the original post.
+
+**4.** Moderator clicks "ban user" button.
+
 **Postcondition:**
+
+That particular member will be kicked out of the group permanently.
 
 # Use Case 11
 
 
-**Actor:**
+**Actor:** User
 
-**Goal:**
+**Goal:** To follow another user.
 
-**Precondition:**
+**Precondition:** The actor should not follow the other user yet.
 
 **Steps:** 
 
+**1.** The actor user enters to the other user's profile.
+**2.** The actor user clicks "follow" button.
+
 **Postcondition:**
+
+The actor user will follow the other user.
 
 # Use Case 12
 

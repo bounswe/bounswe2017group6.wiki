@@ -229,6 +229,7 @@ That particular member will be kicked out of the group permanently.
 **Steps:** 
 
 **1.** The actor user enters to the other user's profile.
+
 **2.** The actor user clicks "follow" button.
 
 **Postcondition:**
@@ -238,26 +239,60 @@ The actor user will follow the other user.
 # Use Case 12
 
 
-**Actor:**
+**Actor:** User / Moderator
 
-**Goal:**
+**Goal:** To change privacy settings.
 
-**Precondition:**
+**Precondition:** Actors should be logged in. When the privacy settings of a group is changing, the actor must be a "Moderator"
 
 **Steps:** 
 
+**1.** The user enters their profile or their post.
+
+**2.** The user clicks "settings" button.
+
+**3.** The user chooses what to make public or private.
+
+**4.** The user clicks "confirm" button.
+
+**5.** To change privacy settings of a group, the moderator enters the group's homepage.
+
+**6.** The moderator clicks "settings" button.
+
+**7.** The moderator chooses if the group should be public or private.
+
+**8.** The moderator clicks "confirm" button.
+
 **Postcondition:**
+
+If the privacy setting of a user's profile or the user's post is public, then it can be seen to guests and users. Otherwise, it can be seen to the followers of the user.
+
+If the privacy setting of a group is public, then the group's content can be seen by guests and users. Otherwise, the content can only be seen by the members of the group.
 
 # Use Case 13
 
-**Actor:**
+**Actor:** Guest/ User
 
-**Goal:**
+**Goal:** To search for an element.
 
-**Precondition:**
+**Precondition:** none
 
 **Steps:** 
 
+**1.** The actor enters homepage.
+
+**2.** The actor writes the keyword to the search box.
+
+**3.** The actor selects what to search (i.e content, group, profile).
+
+**4.** The actor clicks "search" button.
+
+**5.** The user may click "advanced search" button as well, so that he/she can make an advanced search.
+
+**6.** The actor sees the results.
+
+**7.** The actor can sort the results.
+
 **Postcondition:**
 
-
+If the user makes advanced search, then he/she sees the filtered results according to his/her conditions. The guest sees normal results. The keyword will be saved to the user's search history.

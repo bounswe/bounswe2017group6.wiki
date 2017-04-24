@@ -17,16 +17,17 @@
 * **FAQ/Rules Section:** A part of the **group**, which is always displayed, that contains general rules regarding **post**s, and/or frequently asked questions.
 * **Tag:** A keyword that is assigned to content, so that content may be matched.
 * **Recommendation:** The **system**'s way of identifying relevant content that a certain **user** might find interesting.
-
-
+* **Video:**  A recording of moving pictures and sound, especially as a digital file, DVD, etc.
+* **Semantic:**  Semantics is the study of the meanings of words and phrases in a language.
 # Requirements
 
 ##  1. Functional Requirements
 * 1.1. User Requirements
   * 1.1.1. Sign-up and Login
     * 1.1.1.1. People who want to be a member of application shall be able to create new account by providing their username, e-mail and password.
-    * 1.1.1.2. Users with an account shall be able to log in by entering their usernames/e-mails and their passwords.
-    * 1.1.1.3. Users forgetting their passwords or usernames shall be able to reset their passwords or to learn their usernames via their e-mail addresses.
+    * 1.1.1.2. People who want to be a member of application shall be able to create new accountby using their Google accounts or Facebook accounts.
+    * 1.1.1.3. Users with an account shall be able to log in by entering their usernames/e-mails and their passwords.
+    * 1.1.1.4. Users forgetting their passwords or usernames shall be able to reset their passwords or to learn their usernames via their e-mail addresses.
   * 1.1.2. User Activity
     * 1.1.2.1. Users shall be able to edit their personal pages.
     * 1.1.2.2. Users shall be able to view other users' personal pages.
@@ -65,6 +66,7 @@
    * 1.2.5.3. Users shall be able to create events in group.
      * 1.2.5.3.1. Users shall be able to specify the time of the event up to the dates, and hour(s) if necessary.
      * 1.2.5.3.2. Users shall be able to specify the place of the event via a Google Maps interface.
+     * 1.2.5.3.3. Users shall be able to create their own templates in order to spesify the event they created.
    * 1.2.5.4. Users shall be able to post polls.
      * 1.2.5.4.1. Users shall be able to vote on polls.
      * 1.2.5.4.2. Users shall be able to view the current results of the poll after they have voted.
@@ -99,18 +101,18 @@
   * 1.5.4. The recommendation system shall be able to offer events to users based on their past activities and profile.
   * 1.5.5. The recommendation system shall be able to offer users other users, events and groups based on their location (e.g., most of the participants of a group might live in the same city).
 * 1.6. Search Requirements
-  * 1.6.1. Users shall be able to search for users, groups, posts and tags.
+  * 1.6.1. Users shall be able to search for users, groups and tags.
   * 1.6.2. The search system shall work semantically over groups, posts and tags.
   * 1.6.3. Users shall be able to do advanced search.
     * 1.6.3.1. Users may specify the group they are searching in, or choose to search the whole (public parts of) the system.
     * 1.6.3.2. Users may filter results for a specific time interval (last hour, 8 hours, last day, last week, last month) in their search.
     * 1.6.3.3. Users may filter results by whether the content they search for contained videos, photos, documents, or none.
     * 1.6.3.4. Users may filter results by other user names (whether that user shared or commented on the content).
-    * 1.6.3.5. Users may filter results by type (post, event or poll).
+    * 1.6.3.5. Users may filter results by type (event or poll).
 
 ## 2. Non-functional Requirements
 * 2.1. Availability
-  * 2.1.1. The system should have a Web application which supports the latest version of Firefox (currently 51.0.1).
+  * 2.1.1. The system should have a Web application which supports the latest version of Firefox (currently 53.0.0).
   * 2.1.2. The system should have an Android application which supports the latest version of Android operating system (currently Android 7 Nougat).
   * 2.1.3. A Firefox plugin should be created that enables users to create visual annotations.
     * 2.1.3.1 The annotations should follow the W3C Web Annotation Model standard.
@@ -121,7 +123,7 @@
 * 2.3. Reliability and Back-ups
   * 2.3.1. The system shall be able to recover itself to its last known status after a crash within 5 minutes of coming online.
   * 2.3.2. The system shall do weekly full back-ups, and daily differential back-ups.
-  * 2.3.3. The system shall support up to 500 simultaneous users.
+  * 2.3.3. The system shall support up to 1500 simultaneous users.
 * 2.4. Performance
   * 2.4.1. The system shall respond to users in at most 5 seconds.
 * 2.5. Maintainability

@@ -4,8 +4,8 @@ You can access our use cases from [here](https://drive.google.com/file/d/0B5U1-9
 
 # Use Case Diagram
 
+[![image](http://i.hizliresim.com/W0PAlE.png)](http://hizliresim.com/W0PAlE)
 
-![ ](http://i.hizliresim.com/W09v8m.png)
 
 
 # Scenarios

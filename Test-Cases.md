@@ -29,7 +29,7 @@
 
 
 
-**Test Case ID: 2**
+## Test Case ID: 2
 
 **Test Priority:** High
 
@@ -64,3 +64,35 @@
 |8| Click "Create" button. | N/A  | The new public group Go lovers's page opens.| N/A | N/A | N/A
 
 **Post-conditions:** A new group "Go lovers" is created. The founder of the group is a moderator.
+
+
+
+## Test Case ID: 3
+
+**Test Priority:** High
+
+**Module Name:** Log in
+
+**Test Title:** Logging in InterestHub.
+
+**Purpose:** Testing if the logging in to the system works
+
+**Related Requirements:** 1.1.1.3, 1.1.1.4
+
+**Test Designed By:** Yağmur Ceren Dardağan
+
+**Test Design Date:** 08/05/2017
+
+**Pre-conditions:** Having an account on InterestHub.
+
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Locate the login bar on the screen | N/A | N/A | N/A | N/A | N/A |
+| 2 | Type e-mail address  | "example@outlook.com" | N/A | N/A | N/A | N/A |
+| 3 | Type password  | "123456" | N/A | N/A | N/A | N/A |
+| 4 | Press enter | N/A | Redirected to the home page | N/A | N/A | N/A |
+
+
+**Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "E-mail or password is not correct." on the page, otherwise he/she will be directed to the home page .
+

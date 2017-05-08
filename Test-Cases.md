@@ -27,3 +27,40 @@
 
 **Post-Conditions:** If a group called "Go Lovers" exists, it should be visible on the screen at the top and any other relevant groups should also be listed.
 
+
+
+**Test Case ID: 2**
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** Creating a group.
+
+**Purpose:** Testing if a user can create a group without any problems.
+
+**Related Requirements:** 1.1.2.3
+
+**Test Designed By:** Berkay Kozan
+
+**Test Design Date:** 08/05/2017
+
+**Test Executed By:** N/A
+
+**Test Execution Date:** N/A
+
+**Pre-conditions:** User must be a registered user.
+
+
+| Steps | Test Steps | Test Data| Expected Result | Actual Result| Status(Pass/Fail)| Notes|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | Click "Create Group" button on homepage.  | N/A  | Group creation page opens.  | N/A | N/A | N/A|
+| 2 | Enter a group name.  | "Go lovers" | N/A  | N/A | N/A | N/A|
+| 3 | Enter group's description.  |"This group brings Go players together." | N/A  | N/A  | N/A | N/A |
+| 4 | Click "Enter an URL" button in "Group Icon" section.  | N/A | URL pop-up of InterestHub opens. | N/A | N/A | N/A|
+| 5 | Enter an URL.  | "https://assets.wired.com/photos/w_1440/wp-content/uploads/2016/01/DeepMind_Go_Press_3.jpg" | N/A | N/A | N/A | N/A|
+| 6 | Enter tags.  | "#Brainy, #Fun"  | N/A  | N/A | N/A | N/A
+|7| Choose privacy, public or private.  | privacy= "public"  | N/A  | N/A | N/A | N/A
+|8| Click "Create" button. | N/A  | The new public group Go lovers's page opens.| N/A | N/A | N/A
+
+**Post-conditions:** A new group "Go lovers" is created. The founder of the group is a moderator.

@@ -127,3 +127,35 @@
 **Post-Conditions:** A new content is created and published on the group. All relations between post, user and tags are established in the database.
 
 
+## Test Case ID: 5
+
+**Test Priority:** High
+
+**Module Name:** Group
+
+**Test Title:** Creating a new event
+
+**Purpose:** Testing if user be able to create event succefully
+
+**Related Requirements:** 1.2.5.3
+
+**Test Designed By:** Emre Eren
+
+**Test Design Date:** 09/05/2017
+
+**Pre-conditions:** User must be logged in to InterestHub.
+
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Open group's home page | N/A | "Create Event" is appeared. | N/A | N/A | N/A |
+| 2 | Click the "create event" button  | N/A | Event creation page opens | N/A | N/A | N/A |
+| 3 | Enter event name | SpringFest | N/A | N/A | N/A | N/A |
+| 4 | Enter event description | Come and join us to enjoy great concerts | N/A | N/A | N/A | N/A |
+| 4 | Enter event date and time | 18-05-2017 | N/A | N/A | N/A | N/A |
+| 4 | Enter event place | Boğaziçi University | N/A | N/A | N/A | N/A |
+| 4 | Click "create event" button | N/A | Event page of "SpringFest" is opened | N/A | N/A | N/A |
+
+
+**Post-Conditions:** A new event is created and published on the group. If group is public, event can be seen by anyone, if private, event can be seen by only group members. Event is also recorded in database.
+

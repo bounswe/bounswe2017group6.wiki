@@ -168,7 +168,7 @@
 
 **Test Title:** Sign Up
 
-**Purpose:** Testing if the register functionality works as intended
+**Purpose:** Testing if the Sign Up functionality works as intended
 
 **Related Requirements:** 1.1.1.1
 
@@ -192,3 +192,30 @@
 
 
 **Post-Conditions:** A new account is created if this given e-mail doesn't have an account related to it.
+
+## Test Case ID: 6
+
+**Test Priority:** Medium
+
+**Module Name:** Sign Up
+
+**Test Title:** Sign Up with Facebook
+
+**Purpose:** Testing if the Sign Up with facebook functionality works as intended
+
+**Related Requirements:** 1.1.1.2
+
+**Test Designed By:** Yusufcan Manav
+
+**Test Design Date:** 09/05/2017
+
+**Pre-conditions:** No
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Open website's homepage | N/A | On the bottom sign up section appears. | N/A | N/A | N/A |
+| 2 | Click Connect with Facebook  | N/A | A facebook pop up should appear. | N/A | N/A | N/A |
+| 3 | Click OK in this pop up  | N/A | Redirected to the home page | N/A | N/A | N/A |
+
+
+**Post-Conditions:** A new account is created if this given facebook account doesn't have an account related to it.

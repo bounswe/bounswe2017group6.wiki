@@ -96,3 +96,34 @@
 
 **Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "E-mail or password is not correct." on the page, otherwise he/she will be directed to the home page .
 
+
+## Test Case ID: 4
+
+**Test Priority:** High
+
+**Module Name:** Tag
+
+**Test Title:** Tagging item while creating.
+
+**Purpose:** Testing whether a user can tag an item while creating it.
+
+**Related Requirements:** 1.1.1.3, 1.1.1.4
+
+**Test Designed By:** Yusuf Hakan Kalayci
+
+**Test Design Date:** 09/05/2017
+
+**Pre-conditions:** User must be logged in to InterestHub.
+
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Browse the post creation page | N/A | N/A | N/A | N/A | N/A |
+| 2 | Fill the post creation form.  | Yurdumun sairleri kosesine uzun zamandir siir yazip gonderen bir robot var. | N/A | N/A | N/A | N/A |
+| 3 | Add tags to post | tags = "siir, AI, YapayZeka" | N/A | N/A | N/A | N/A |
+| 4 | Click the create button |  | The post is created with tags siir, AI and YapayZeka. | N/A | N/A | N/A |
+
+
+**Post-Conditions:** A new content is created and published on the group. All relations between post, user and tags are established in the database.
+
+

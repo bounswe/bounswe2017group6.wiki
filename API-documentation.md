@@ -91,7 +91,7 @@ http://34.208.111.47:8080/hospital/doctor/{id}
 {"status": "OK", "message": ""}'
 `
 
-# DELETE
+### DELETE
 
 Deletes a doctor in given id.
 

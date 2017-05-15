@@ -20,6 +20,12 @@ Get information for a single department.
 |----|----|
 |id|The id for the department.|
 
+## Response Format
 
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a department object in JSON format. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"department does not exist"}`
 
 

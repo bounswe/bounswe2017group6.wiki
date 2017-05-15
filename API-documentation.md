@@ -30,47 +30,39 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-**request:**
+request: `$ curl -X GET "http://localhost/hospital/department/1"`
 
-`$ curl -X GET "http://localhost/hospital/department/1"`
+response: `{
+    "name": "Kulak Burun Bogaz"
+}`
 
-**response:**
 
-    {
-        "name": "Kulak Burun Bogaz"
-    }
+# Get a rendezvous
 
-# Modify a department
-
-Modify an existing department, in particular change its name.
+Get information for a single department.
 
 ## Endpoint
-    PUT /hospital/department/{id}
+    GET /hospital/rendezvous/{id}
 
 ## Request Parameters
 |PATH PARAMETER|VALUE|
 |----|----|
-|id|The id for the department.|
-
-|QUERY PARAMETER|VALUE|
-|----|----|
-|name|The new name for the existing department|
+|id|The id for the rendezvous.|
 
 ## Response Format
 
-On success, the HTTP status code in the response header is `200` OK. On error, the header status code is
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a department object in JSON format. Example :
+
+`{"Patient": "qwer qwerty", "Time": "2017-05-08 21:49:24.362765+00:00", "Doctor Name": "Deniz Yilmaz"}`
+
+On error, the header status code is
 an error code and the response body contains the following JSON object:
 
-`{"status":"FAIL", "message":"department does not exist"}`
+`{"status":"FAIL", "message":"rendezvous does not exist"}`
 
 ## Example
 
-**request:**
+Request: `$ curl -X GET "http://localhost/hospital/rendezvous/3"`
 
-`$ curl -X PUT "http://localhost/hospital/department/1" -H "name: Kulak Burun Bogaz"`
-
-**response:**
-
-    {
-        "status":"OK", "message":""
-    }
+Response `{"Patient": "qwer qwerty", "Doctor Name": "Kazim Kazim", "Time": "2017-04-23 22:07:39.117858+00:00"}`

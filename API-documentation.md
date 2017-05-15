@@ -34,21 +34,9 @@ request: `$ curl -X GET 127.0.0.1:8000/hospital/patient/1/`
 {"name": "qwer", "lastname": "qwerty", "age": 34}'
 `
 ### PUT
-Modify an existing patient, in particular change its fields such as name, age or lastname.
-#### Request Parameters
-|PATH PARAMETER|VALUE|
-|----|----|
-|id|The id for the patient.|
 #### Resource URL
-http://34.208.111.47:8080/hospital/patient/{id}
-
 #### Example Request
-`$ curl -X PUT 34.208.111.47:8080/hospital/patient/1/ -d '{"name": "Shauna", "lastname":"Vayne", "Age":18 }'`
-
 #### Example Response
-`
-{"status": "OK", "message": ""}'
-`
 
 ### DELETE
 #### Resource URL
@@ -103,7 +91,7 @@ http://34.208.111.47:8080/hospital/doctor/{id}
 {"status": "OK", "message": ""}'
 `
 
-### DELETE
+# DELETE
 
 Deletes a doctor in given id.
 
@@ -128,7 +116,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-`$ curl -X DELETE 34.208.111.47:8080/hospital/doctor/1/ -d '{"name": "Deniz Yılmaz"}'`
+request: `$ curl -X DELETE localhost:8000/hospital/doctor_single/1/ -d '{"name": "Deniz Yılmaz"}'`
 
 response:
 
@@ -236,7 +224,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-`$ curl -X DELETE 34.208.111.47:8080/hospital/department/3/ -d '{"name": "Dahiliye"}'`
+`$ curl -X DELETE 34.208.111.47:8080/hospital/doctor/3/ -d '{"name": "Dahiliye"}'`
 
 response:
 
@@ -248,21 +236,60 @@ response:
 ## /hospital/rendezvous/
 
 ### GET
+
+Returns all rendezvous without any parameter.
+
 #### Resource URL
+
+http://34.208.111.47:8080/hospital/rendezvous
+
 #### Example Request
+
+`GET http://34.208.111.47:8080/hospital/rendezvous`
+
 #### Example Response
 
+`{"rendezvous": [{"Doctor name and lastname": "Kazim Kazim", "time": "2017-04-23T22:07:39.117Z", "Patient name and lastname": "qwer qwerty"}, {"Doctor name and lastname": "Deniz Yilmaz", "time": "2017-04-23T23:06:05.880Z", "Patient name and lastname": "kkkkkk llllll"}, {"Doctor name and lastname": "qwert qwerty", "time": "2017-04-23T23:07:27.308Z", "Patient name and lastname": "kkkkkk llllll"}, {"Doctor name and lastname": "Deniz Yilmaz", "time": "2017-05-08T21:49:24.362Z", "Patient name and lastname": "qwer qwerty"}, {"Doctor name and lastname": "Deniz Yilmaz", "time": "2017-05-08T21:50:57.062Z", "Patient name and lastname": "qwer qwerty"}]}`
+
+
 ### POST
+
+Post rendezvous information and send a rendezvous to the database
+
+|QUERY PARAMETER|VALUE|
+|----|----|
+|doctor_id|The id of relevant doctor|
+|patient_id|The id of relevant patient|
+
 #### Resource URL
+
+http://34.208.111.47:8080/hospital/rendezvous
+
 #### Example Request
+
+`POST http://34.208.111.47:8080/hospital/rendezvous`
+
 #### Example Response
+
+`{"status": "OK", "message": "rendezvous added"}`
 
 ## /hospital/rendezvous/:id
 
 ### GET
+
+Returns single rendezvous without any parameter.
+
 #### Resource URL
+
+http://34.208.111.47:8080/hospital/rendezvous/{id}
+
 #### Example Request
+
+`GET http://34.208.111.47:8080/hospital/rendezvous/{id}`
+
 #### Example Response
+
+`{"Time": "2017-04-23 22:07:39.117858+00:00", "Patient": "qwer qwerty", "Doctor Name": "Kazim Kazim"}`
 
 ### DELETE
 #### Resource URL
@@ -309,69 +336,3 @@ response:
     }
 
 
-
-# Get a rendezvous
-
-Get information for a single rendezvous.
-
-## Endpoint
-    GET /hospital/rendezvous/{id}
-
-## Request Parameters
-|PATH PARAMETER|VALUE|
-|----|----|
-|id|The id for the rendezvous.|
-
-## Response Format
-
-On success, the HTTP status code in the response header is `200` OK and the response
-body contains a department object in JSON format. Example :
-
-`{"Patient": "qwer qwerty", "Time": "2017-05-08 21:49:24.362765+00:00", "Doctor Name": "Deniz Yilmaz"}`
-
-On error, the header status code is
-an error code and the response body contains the following JSON object:
-
-`{"status":"FAIL", "message":"rendezvous does not exist"}`
-
-## Example
-
-Request: `$ curl -X GET "http://localhost:8000/hospital/rendezvous/3"`
-
-Response `{"Patient": "qwer qwerty", "Doctor Name": "Kazim Kazim", "Time": "2017-04-23 22:07:39.117858+00:00"}`
-
-
-# POST  rendezvous
-
-Post rendezvous information and send a rendezvous to the database
-
-## Endpoint
-    POST /hospital/rendezvous/
-
-## Request Parameters
-|PATH PARAMETER|VALUE|
-|----|----|
-|id|The id for the rendezvous.|
-
-|QUERY PARAMETER|VALUE|
-|----|----|
-|doctor_id|The id of relevant doctor|
-|patient_id|The id of relevant patient|
-
-## Response Format
-
-On success, the HTTP status code in the response header is `200` OK and the response
-body contains a department object in JSON format. Example :
-
-`{"status":"OK", "message":"rendezvous added"}`
-
-On error, the header status code is
-an error code and the response body contains the following JSON object:
-
-`{"status":"FAIL", "message":"wrong data format"}`
-
-## Example
-
-Request: `$ curl --data "doctor_id="3"&patient_id=3" POST "http://localhost:8000/hospital/rendezvous"`
-
-Response `{"status":"OK", "message":"rendezvous added"}`

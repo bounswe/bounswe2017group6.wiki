@@ -118,6 +118,36 @@ GET http://127.0.0.1:8000/hospital/patient/
 ## Example Response
 {"patients": [{"name": "qwer", "lastname": "qwerty", "age": 34}, {"name": "rttyu", "lastname": "qwe", "age": 45}, {"name": "kkkkkk", "lastname": "llllll", "age": 34}]}
 
+# Delete a Doctor
+
+Deletes a doctor in given id.
+
+## Endpoint
+    DELETE /hospital/doctor/{id}
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the doctor.|
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a doctor object in JSON format. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"doctor does not exist"}`
+
+## Example
+
+request: `$ curl -X DELETE localhost:8000/hospital/doctor_single/1/ -d '{"name": "Deniz Yılmaz"}'`
+
+response:
+
+    {
+        "status":"OK", "message":""
+    }
+
 
 # Get a department
 

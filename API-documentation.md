@@ -51,7 +51,7 @@ Modify an existing department, in particular change its name.
 |PATH PARAMETER|VALUE|
 |----|----|
 |id|The id for the department.|
-|----|----|
+
 |QUERY PARAMETER|VALUE|
 |----|----|
 |name|The new name for the existing department|

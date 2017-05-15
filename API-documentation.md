@@ -10,10 +10,36 @@ GET http://127.0.0.1:8000/hospital/patient/
 `
 {"patients": [{"name": "qwer", "lastname": "qwerty", "age": 34}, {"name": "rttyu", "lastname": "qwe", "age": 45}, {"name": "kkkkkk", "lastname": "llllll", "age": 34}]}
 `
-### POST
+# POST
+
+Creates a patient with new id.
+
+## Endpoint
+    POST /hospital/patient/
+
 #### Resource URL
-#### Example Request
-#### Example Response
+http://34.208.111.47:8080/hospital/patient/
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a patient object in JSON format. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"wrong data format"}`
+
+## Example
+
+request: `$ curl -X POST localhost:8000/hospital/patient/ -d '{"name": "Kerem", "lastname": "Kolsuz", "age": 25},'`
+
+response:
+
+    {
+        "status":"OK", "message":""
+    }
+
+
+
 
 ## /hospital/patient:id
 
@@ -34,26 +60,44 @@ request: `$ curl -X GET 127.0.0.1:8000/hospital/patient/1/`
 {"name": "qwer", "lastname": "qwerty", "age": 34}'
 `
 ### PUT
-Modify an existing patient, in particular change its fields such as name, age or lastname.
-#### Request Parameters
-|PATH PARAMETER|VALUE|
-|----|----|
-|id|The id for the patient.|
- #### Resource URL
-http://34.208.111.47:8080/hospital/patient/{id}
-
- #### Example Request
-`$ curl -X PUT 34.208.111.47:8080/hospital/patient/1/ -d '{"name": "Shauna", "lastname":"Vayne", "Age":18 }'`
-
- #### Example Response
-`
-{"status": "OK", "message": ""}'
-`
-
-### DELETE
 #### Resource URL
 #### Example Request
 #### Example Response
+
+# DELETE
+
+Deletes existing patient via given id.
+
+## Endpoint
+    DELETE /hospital/patient/{id}
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the patient.|
+
+#### Resource URL
+http://34.208.111.47:8080/hospital/patient/{id}
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a patient object in JSON format. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"patient does not exist"}`
+
+## Example
+
+request: `$ curl -X DELETE localhost:8000/hospital/patient_single/1/ -d '{"name": "rttyu"}'`
+
+response:
+
+    {
+        "status":"OK", "message":""
+    }
+
+
 
 ## /hospital/doctor/
 

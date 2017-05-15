@@ -6,3 +6,20 @@ http://127.0.0.1:8000/hospital/patient/
 GET http://127.0.0.1:8000/hospital/patient/
 ## Example Response
 {"patients": [{"name": "qwer", "lastname": "qwerty", "age": 34}, {"name": "rttyu", "lastname": "qwe", "age": 45}, {"name": "kkkkkk", "lastname": "llllll", "age": 34}]}
+
+
+# Get a department
+
+Get information for a single department.
+
+## Endpoint
+    GET /hospital/patient/{id}
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the department.|
+
+
+
+

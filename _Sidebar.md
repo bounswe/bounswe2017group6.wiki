@@ -5,7 +5,7 @@
 * [Lelylan API Research](https://github.com/bounswe/bounswe2017group6/wiki/Overview-of-Lelylan-API)
 
 **API Documentation**
-* [Api Documentation](https://github.com/bounswe/bounswe2017group6/wiki/API-documentation)
+* [API Documentation](https://github.com/bounswe/bounswe2017group6/wiki/API-documentation)
 
 **Project Requirements**
 * [Project Requirements](https://github.com/bounswe/bounswe2017group6/wiki/Project-Requirements)

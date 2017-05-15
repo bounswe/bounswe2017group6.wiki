@@ -64,9 +64,21 @@ request: `$ curl -X GET 127.0.0.1:8000/hospital/doctor/1/`
 `
 
 ### PUT
+Modify an existing doctor, in particular change its fields such as name, age.
+#### Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the department.|
 #### Resource URL
+http://34.208.111.47:8080/hospital/doctor/{id}
+
 #### Example Request
+`$ curl -X PUT localhost:8000/hospital/doctor/1/ -d '{"name": "Firat", "lastname":"Tekin", "Age":30 }'`
+
 #### Example Response
+`
+{"status": "OK", "message": ""}'
+`
 
 # Delete a doctor
 

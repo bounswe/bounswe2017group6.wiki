@@ -34,9 +34,21 @@ request: `$ curl -X GET 127.0.0.1:8000/hospital/patient/1/`
 {"name": "qwer", "lastname": "qwerty", "age": 34}'
 `
 ### PUT
+Modify an existing patient, in particular change its fields such as name, age or lastname.
+#### Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the patient.|
 #### Resource URL
+http://34.208.111.47:8080/hospital/patient/{id}
+
 #### Example Request
+`$ curl -X PUT 34.208.111.47:8080/hospital/patient/1/ -d '{"name": "Shauna", "lastname":"Vayne", "Age":18 }'`
+
 #### Example Response
+`
+{"status": "OK", "message": ""}'
+`
 
 ### DELETE
 #### Resource URL

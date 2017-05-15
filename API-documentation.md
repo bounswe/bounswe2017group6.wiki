@@ -116,7 +116,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-`$ curl -X DELETE 34.208.111.47:8080/hospital/department/1/ -d '{"name": "Deniz Yılmaz"}'`
+`$ curl -X DELETE 34.208.111.47:8080/hospital/doctor/1/ -d '{"name": "Deniz Yılmaz"}'`
 
 response:
 
@@ -224,7 +224,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-`$ curl -X DELETE 34.208.111.47:8080/hospital/doctor/3/ -d '{"name": "Dahiliye"}'`
+`$ curl -X DELETE 34.208.111.47:8080/hospital/department/3/ -d '{"name": "Dahiliye"}'`
 
 response:
 

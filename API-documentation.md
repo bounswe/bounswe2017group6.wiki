@@ -104,7 +104,7 @@ Deletes a doctor in given id.
 |id|The id for the doctor.|
 
 #### Resource URL
-http://34.208.111.47:8080/hospital/doctor_single/{id}
+http://34.208.111.47:8080/hospital/doctor/{id}
 
 ## Response Format
 
@@ -224,7 +224,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X DELETE localhost:8000/hospital/department/1/ -d '{"name": "Dahiliye"}'`
+`$ curl -X DELETE 34.208.111.47:8080/hospital/doctor/3/ -d '{"name": "Dahiliye"}'`
 
 response:
 

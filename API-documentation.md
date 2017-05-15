@@ -206,7 +206,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X PUT localhost:8000/hospital/department/1/ -d '{"name": "Dahiliye"}'`
+request: `$ curl -X DELETE localhost:8000/hospital/department/1/ -d '{"name": "Dahiliye"}'`
 
 response:
 

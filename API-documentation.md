@@ -30,7 +30,8 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-`$ curl -X GET "http://localhost/hospital/department/1"`
-`{
+request: `$ curl -X GET "http://localhost/hospital/department/1"`
+
+response: `{
     "name": "Kulak Burun Bogaz"
 }`

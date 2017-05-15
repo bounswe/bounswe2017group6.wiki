@@ -36,8 +36,8 @@ an error code and the response body contains the following JSON object:
 
 **response:**
 
-`{
+    {
 
     "name": "Kulak Burun Bogaz"
 
-}`
+    }

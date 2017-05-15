@@ -37,9 +37,42 @@ response: `{
 }`
 
 
+# Modify a department
+
+Modify an existing department, in particular change its name.
+
+## Endpoint
+    PUT /hospital/department/{id}
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the department.|
+
+|QUERY PARAMETER|VALUE|
+|----|----|
+|name|The new name for the existing department|
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a department object in JSON format. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"department does not exist"}`
+
+## Example
+
+request: `$ curl -X PUT "http://localhost:8000/hospital/department/1" -H "name: Kulak Burun Bogaz"`
+
+response: `{
+    "status":"OK", "message":""
+}`
+
+
 # Get a rendezvous
 
-Get information for a single department.
+Get information for a single rendezvous.
 
 ## Endpoint
     GET /hospital/rendezvous/{id}
@@ -66,3 +99,39 @@ an error code and the response body contains the following JSON object:
 Request: `$ curl -X GET "http://localhost:8000/hospital/rendezvous/3"`
 
 Response `{"Patient": "qwer qwerty", "Doctor Name": "Kazim Kazim", "Time": "2017-04-23 22:07:39.117858+00:00"}`
+
+
+# POST  rendezvous
+
+Post rendezvous information and send a rendezvous to the database
+
+## Endpoint
+    POST /hospital/rendezvous/
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the rendezvous.|
+
+|QUERY PARAMETER|VALUE|
+|----|----|
+|doctor_id|The id of relevant doctor|
+|patient_id|The id of relevant patient|
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a department object in JSON format. Example :
+
+`{"status":"OK", "message":"rendezvous added"}`
+
+On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"wrong data format"}`
+
+## Example
+
+Request: `$ curl --data "doctor_id="3"&patient_id=3" POST "http://localhost:8000/hospital/rendezvous"`
+
+Response `{"status":"OK", "message":"rendezvous added"}`

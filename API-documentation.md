@@ -197,6 +197,9 @@ Deletes a department in given id.
 |----|----|
 |id|The id for the department.|
 
+#### Resource URL
+http://34.208.111.47:8080/hospital/department/{id}
+
 ## Response Format
 
 On success, the HTTP status code in the response header is `200` OK and the response

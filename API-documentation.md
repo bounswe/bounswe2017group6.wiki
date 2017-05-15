@@ -18,10 +18,21 @@ GET http://127.0.0.1:8000/hospital/patient/
 ## /hospital/patient:id
 
 ### GET
+Get information about a single patient.
+#### Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the patient.|
 #### Resource URL
-#### Example Request
-#### Example Response
+http://34.208.111.47:8080/hospital/patient/{id}
 
+#### Example Request
+request: `$ curl -X GET 127.0.0.1:8000/hospital/patient/1/`
+
+#### Example Response
+`
+{"name": "qwer", "lastname": "qwerty", "age": 34}'
+`
 ### PUT
 #### Resource URL
 #### Example Request

@@ -39,3 +39,38 @@ an error code and the response body contains the following JSON object:
     {
         "name": "Kulak Burun Bogaz"
     }
+
+# Modify a department
+
+Modify an existing department, in particular change its name.
+
+## Endpoint
+    PUT /hospital/department/{id}
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the department.|
+|----|----|
+|QUERY PARAMETER|VALUE|
+|----|----|
+|name|The new name for the existing department|
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{"status":"FAIL", "message":"department does not exist"}`
+
+## Example
+
+**request:**
+
+`$ curl -X PUT "http://localhost/hospital/department/1" -H "name: Kulak Burun Bogaz"`
+
+**response:**
+
+    {
+        "status":"OK", "message":""
+    }

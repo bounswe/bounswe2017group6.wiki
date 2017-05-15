@@ -47,7 +47,7 @@ http://34.208.111.47:8080/hospital/patient/{id}
 
  #### Example Response
 `
--{"status": "OK", "message": ""}'
+{"status": "OK", "message": ""}'
 `
 
 ### DELETE

@@ -13,7 +13,7 @@ GET http://127.0.0.1:8000/hospital/patient/
 Get information for a single department.
 
 ## Endpoint
-    GET /hospital/patient/{id}
+    GET /hospital/department/{id}
 
 ## Request Parameters
 |PATH PARAMETER|VALUE|
@@ -28,4 +28,8 @@ an error code and the response body contains the following JSON object:
 
 `{"status":"FAIL", "message":"department does not exist"}`
 
+## Example
 
+`$ curl -X GET "http://localhost/hospital/department/1"`
+`{
+    "name": "

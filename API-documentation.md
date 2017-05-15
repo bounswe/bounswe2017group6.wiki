@@ -1,3 +1,114 @@
+# Endpoints
+## /hospital/patient/
+### GET
+Returns all patients without any parameter.
+#### Resource URL
+http://34.208.111.47:8080/hospital/patient/
+#### Example Request
+GET http://127.0.0.1:8000/hospital/patient/
+#### Example Response
+`
+{"patients": [{"name": "qwer", "lastname": "qwerty", "age": 34}, {"name": "rttyu", "lastname": "qwe", "age": 45}, {"name": "kkkkkk", "lastname": "llllll", "age": 34}]}
+`
+### POST
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/patient:id
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### PUT
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### DELETE
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/doctor/
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### POST
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/doctor/:id
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### PUT
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### DELETE
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/department/
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/department/:id
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### PUT
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### DELETE
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/rendezvous/
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### POST
+#### Resource URL
+#### Example Request
+#### Example Response
+
+## /hospital/rendezvous/:id
+
+### GET
+#### Resource URL
+#### Example Request
+#### Example Response
+
+### DELETE
+#### Resource URL
+#### Example Request
+#### Example Response
+
 # GET Hospital/Patient/	
 Returns all patients without any parameter.
 ## Resource URL

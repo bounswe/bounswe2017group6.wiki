@@ -56,7 +56,7 @@ Get information for a single doctor.
 http://34.208.111.47:8080/hospital/doctor/{id}
 
 #### Example Request
-request: `$ curl -X GET 127.0.0.1:8000/hospital/doctor/1/`
+request: `$ curl -X GET 34.208.111.47:8080/hospital/doctor/1/`
 
 #### Example Response
 `
@@ -73,7 +73,7 @@ Modify an existing doctor, in particular change its fields such as name, age.
 http://34.208.111.47:8080/hospital/doctor/{id}
 
 #### Example Request
-`$ curl -X PUT localhost:8000/hospital/doctor/1/ -d '{"name": "Firat", "lastname":"Tekin", "Age":30 }'`
+`$ curl -X PUT 34.208.111.47:8080/hospital/doctor/1/ -d '{"name": "Firat", "lastname":"Tekin", "Age":30 }'`
 
 #### Example Response
 `

@@ -91,7 +91,7 @@ http://34.208.111.47:8080/hospital/doctor/{id}
 {"status": "OK", "message": ""}'
 `
 
-# Delete a doctor
+# DELETE
 
 Deletes a doctor in given id.
 
@@ -102,6 +102,9 @@ Deletes a doctor in given id.
 |PATH PARAMETER|VALUE|
 |----|----|
 |id|The id for the doctor.|
+
+#### Resource URL
+http://34.208.111.47:8080/hospital/doctor_single/{id}
 
 ## Response Format
 

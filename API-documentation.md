@@ -289,6 +289,8 @@ response:
     }
 
 
+# Endpoints
+
 ## /hospital/rendezvous/
 
 ### GET
@@ -297,15 +299,15 @@ Returns all rendezvous without any parameter.
 
 #### Resource URL
 
-http://34.208.111.47:8080/hospital/rendezvous
+http://34.208.111.47:8080/hospital/rendezvous/
 
 #### Example Request
 
-`GET http://34.208.111.47:8080/hospital/rendezvous`
+GET http://127.0.0.1:8000/hospital/rendezvous/
 
 #### Example Response
-
-`{"rendezvous": [{"Doctor name and lastname": "Kazim Kazim", "time": "2017-04-23T22:07:39.117Z", "Patient name and lastname": "qwer qwerty"}, {"Doctor name and lastname": "Deniz Yilmaz", "time": "2017-04-23T23:06:05.880Z", "Patient name and lastname": "kkkkkk llllll"}, {"Doctor name and lastname": "qwert qwerty", "time": "2017-04-23T23:07:27.308Z", "Patient name and lastname": "kkkkkk llllll"}, {"Doctor name and lastname": "Deniz Yilmaz", "time": "2017-05-08T21:49:24.362Z", "Patient name and lastname": "qwer qwerty"}, {"Doctor name and lastname": "Deniz Yilmaz", "time": "2017-05-08T21:50:57.062Z", "Patient name and lastname": "qwer qwerty"}]}`
+`
+{"rendezvous": [{"Patient name and lastname": "qwer qwerty", "time": "2017-04-23T22:07:39.117Z", "Doctor name and lastname": "Kazim Kazim"}, {"Patient name and lastname": "kkkkkk llllll", "time": "2017-04-23T23:06:05.880Z", "Doctor name and lastname": "Deniz Yilmaz"}, {"Patient name and lastname": "kkkkkk llllll", "time": "2017-04-23T23:07:27.308Z", "Doctor name and lastname": "qwert qwerty"}, {"Patient name and lastname": "qwer qwerty", "time": "2017-05-08T21:49:24.362Z", "Doctor name and lastname": "Deniz Yilmaz"}, {"Patient name and lastname": "qwer qwerty", "time": "2017-05-08T21:50:57.062Z", "Doctor name and lastname": "Deniz Yilmaz"}]}
 
 
 ### POST

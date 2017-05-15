@@ -32,4 +32,5 @@ an error code and the response body contains the following JSON object:
 
 `$ curl -X GET "http://localhost/hospital/department/1"`
 `{
-    "name": "
+    "name": "Kulak Burun Bogaz"
+}`

@@ -349,10 +349,42 @@ http://34.208.111.47:8080/hospital/rendezvous/{id}
 
 `{"Time": "2017-04-23 22:07:39.117858+00:00", "Patient": "qwer qwerty", "Doctor Name": "Kazim Kazim"}`
 
-### DELETE
+# DELETE
+
+Deletes a rendezvous in given id.
+
+## Endpoint
+    DELETE /hospital/rendezvous/{id}
+
+## Request Parameters
+|PATH PARAMETER|VALUE|
+|----|----|
+|id|The id for the rendezvous.|
+
 #### Resource URL
-#### Example Request
-#### Example Response
+http://34.208.111.47:8080/hospital/rendezvous/{id}
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains a rendezvous object in JSON format. On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+`{
+  "message": "rendezvous does not exist",
+  "status": "FAIL"
+}`
+
+## Example
+
+request: `$ curl -X DELETE localhost:8000/hospital/rendezvous_single/1/`
+
+response:
+
+    {
+        "status":"OK", "message":""
+    }
+
 
 # GET Hospital/Patient/	
 Returns all patients without any parameter.

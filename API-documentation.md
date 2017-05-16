@@ -107,9 +107,41 @@ response:
 #### Example Response
 
 ### POST
+Creates a doctorwith new id.
+
+## Endpoint
+    POST /hospital/doctor/
+
 #### Resource URL
-#### Example Request
-#### Example Response
+http://34.208.111.47:8080/hospital/doctor/
+
+## Response Format
+
+On success, the HTTP status code in the response header is `200` OK and the response
+body contains the following:
+    
+    {
+        "status":"OK", "message":""
+    }
+
+On error, the header status code is
+an error code and the response body contains the following JSON object:
+
+    {
+       "status": "FAIL",
+       "message": "wrong data format"
+    }
+
+## Example
+
+request: `$ curl -X POST localhost:8000/hospital/doctor/ -d '{"name": "Ahmet", "lastname": "Mehmet", "age": 46},'`
+
+response:
+
+    {
+        "status":"OK", "message":""
+    }
+
 
 ## /hospital/doctor/:id
 
@@ -184,9 +216,15 @@ response:
 ## /hospital/department/
 
 ### GET
+Returns departments without any parameter.
 #### Resource URL
+http://34.208.111.47:8080/hospital/department/
 #### Example Request
+GET http://127.0.0.1:8000/hospital/department/
 #### Example Response
+`
+{"departments": [{"name": "Goz"}, {"name": "Kulak"}, {"name": "Kardiyoloji"}]}
+`
 
 ## /hospital/department/:id
 

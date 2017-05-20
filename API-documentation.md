@@ -30,7 +30,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X POST localhost:8000/hospital/patient/ -d '{"name": "Kerem", "lastname": "Kolsuz", "age": 25},'`
+request: `$ curl -X POST 34.208.111.47:8080/hospital/patient/ -d '{"name": "Kerem", "lastname": "Kolsuz", "age": 25},'`
 
 response:
 
@@ -89,7 +89,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X DELETE localhost:8000/hospital/patient_single/1/ -d '{"name": "rttyu"}'`
+request: `$ curl -X DELETE 34.208.111.47:8080/hospital/patient_single/1/ -d '{"name": "rttyu"}'`
 
 response:
 
@@ -134,7 +134,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X POST localhost:8000/hospital/doctor/ -d '{"name": "Ahmet", "lastname": "Mehmet", "age": 46},'`
+request: `$ curl -X POST 34.208.111.47:8080/hospital/doctor/ -d '{"name": "Ahmet", "lastname": "Mehmet", "age": 46},'`
 
 response:
 
@@ -204,7 +204,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X DELETE localhost:8000/hospital/doctor_single/1/ -d '{"name": "Deniz Yılmaz"}'`
+request: `$ curl -X DELETE 34.208.111.47:8080/hospital/doctor_single/1/ -d '{"name": "Deniz Yılmaz"}'`
 
 response:
 
@@ -285,7 +285,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X PUT localhost:8000/hospital/department/1/ -d '{"name": "Kulak Burun Bogaz"}'`
+request: `$ curl -X PUT 34.208.111.47:8080/hospital/department/1/ -d '{"name": "Kulak Burun Bogaz"}'`
 
 response:
 
@@ -415,7 +415,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X DELETE localhost:8000/hospital/rendezvous_single/1/`
+request: `$ curl -X DELETE 34.208.111.47:8080/hospital/rendezvous_single/1/`
 
 response:
 
@@ -455,7 +455,7 @@ an error code and the response body contains the following JSON object:
 
 ## Example
 
-request: `$ curl -X DELETE localhost:8000/hospital/doctor_single/1/ -d '{"name": "Deniz Yılmaz"}'`
+request: `$ curl -X DELETE 34.208.111.47:8080/hospital/doctor_single/1/ -d '{"name": "Deniz Yılmaz"}'`
 
 response:
 

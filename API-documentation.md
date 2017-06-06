@@ -114,10 +114,14 @@ response:
 ## /hospital/doctor/
 
 ### GET
+Returns all doctors without any parameter.
 #### Resource URL
+http://34.208.111.47:8080/hospital/doctor/
 #### Example Request
+GET http://127.0.0.1:8000/hospital/doctor/
 #### Example Response
-
+`
+{"doctors": [{"name": "Deniz", "lastname": "Tekin", "age": 34}, {"name": "Sami", "lastname": "Ozan", "age": 45}, {"name": "Yasemin", "lastname": "Olsun", "age": 29}]}
 ### POST
 Creates a doctorwith new id.
 

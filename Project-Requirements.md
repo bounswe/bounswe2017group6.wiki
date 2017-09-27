@@ -25,9 +25,9 @@
 * 1.1. User Requirements
   * 1.1.1. Sign-up and Login
     * 1.1.1.1. People who want to be a member of application shall be able to create new account by providing their username, e-mail and password.
-    * 1.1.1.2. People who want to be a member of application shall be able to create new accountby using their Google accounts or Facebook accounts.
+    * 1.1.1.2. People who want to be a member of application should be able to create new account by using their Google accounts or Facebook accounts.
     * 1.1.1.3. Users with an account shall be able to log in by entering their usernames/e-mails and their passwords.
-    * 1.1.1.4. Users forgetting their passwords or usernames shall be able to reset their passwords or to learn their usernames via their e-mail addresses.
+    * 1.1.1.4. Users forgetting their passwords or usernames should be able to reset their passwords or to learn their usernames via their e-mail addresses.
   * 1.1.2. User Activity
     * 1.1.2.1. Users shall be able to edit their personal pages.
     * 1.1.2.2. Users shall be able to view other users' personal pages.
@@ -36,10 +36,8 @@
     * 1.1.2.5. Users shall be able to follow other users.
       * 1.1.2.5.1. Users shall be able to see the public content shared by other users they follow, if the content is in a public group.
     * 1.1.2.6. Users shall be able to provide semantic tags for community items.
-    * 1.1.2.7. Users shall be able to specify what information is visible to others via privacy settings.
-    * 1.1.2.8. Users shall be able to send private messages to other users, if the other user allows it in their privacy settings.
-       * 1.1.2.8.1. Users shall be able to specify their privacy settings to be able to receive private messages from all users, users in certain groups, or none at all.
-    * 1.1.2.9. The system shall provide a personal feed page for users, containing recent activity of their groups and followed users.
+    * 1.1.2.7. Users should be able to specify what information is visible to others via privacy settings.
+    * 1.1.2.8. The system should provide a personal feed page for users, containing recent activity of their groups and followed users.
   * 1.1.3. Guest Activity
     * 1.1.3.1. Guests shall be able to use the search functionality for groups and people.
     * 1.1.3.2. Guests shall be able to view public groups.
@@ -59,17 +57,16 @@
   * 1.2.5. Groups shall have posts.
    * 1.2.5.1. Users shall be able to post messages in a group.
      * 1.2.5.1.1. Posts shall contain the post date and name of the owner of the post.
-     * 1.2.5.1.2. Users shall be able to supplement their posts via videos linked from YouTube.
+     * 1.2.5.1.2. Users shall be able to supplement their posts via videos linked from YouTube etc.
      * 1.2.5.1.3. Users shall be able to supplement their posts via images of .jpeg, .png, .gif, .bmp formats.
-     * 1.2.5.1.4. Users shall be able to supplement their posts via documents of .txt, .doc or .pdf formats.
    * 1.2.5.2. Users shall be able to delete or edit the posts that they have shared.
    * 1.2.5.3. Users shall be able to create events in group.
      * 1.2.5.3.1. Users shall be able to specify the time of the event up to the dates, and hour(s) if necessary.
-     * 1.2.5.3.2. Users shall be able to specify the place of the event via a Google Maps interface.
-     * 1.2.5.3.3. Users shall be able to create their own templates in order to spesify the event they created.
-   * 1.2.5.4. Users shall be able to post polls.
-     * 1.2.5.4.1. Users shall be able to vote on polls.
-     * 1.2.5.4.2. Users shall be able to view the current results of the poll after they have voted.
+     * 1.2.5.3.2. Users shall be able to specify the place of the event.
+     * 1.2.5.3.3. Users shall be able to create their own templates in order to specify the post they created.
+   * 1.2.5.4. Users should be able to post polls.
+     * 1.2.5.4.1. Users should be able to vote on polls.
+     * 1.2.5.4.2. Users should be able to view the current results of the poll after they have voted.
    * 1.2.5.5. Users shall be able to interact with posts in groups.
      * 1.2.5.5.1. Users shall be able to upvote/downvote (or equivalent) posts.
      * 1.2.5.5.2. Users shall be able to comment on posts.
@@ -77,19 +74,16 @@
      * 1.2.5.5.4. Users shall be able to flag posts with ill content.
   * 1.2.6. The system shall list posts in groups in order of recent activity.
   * 1.2.7. Groups shall have a Rules/FAQ section.
-  * 1.2.8. The system shall be able to merge two groups if the admins agree to it.
 * 1.3. Admin Requirements
-  * 1.3.1. The system shall make the founder of a group the Admin.
+  * 1.3.1. The system shall assign the founder of a group as an Admin.
   * 1.3.2. The system shall provide admins with a special "Control Panel" page.
     * 1.3.2.1. The Control Panel page shall include flagged posts for ill behaviour.
     * 1.3.2.2. The Control Panel page shall allow admins to appoint other admins.
     * 1.3.2.3. The Control Panel page shall include a list of banned users.
     * 1.3.2.4. The Control Panel page shall allow admins to edit the Rules/FAQ section of the groups.
-    * 1.3.2.5. The Control Panel page shall include merge requests from other groups' admins.
   * 1.3.3. Admins shall be able to ban users permanently or temporarily from their respective groups.
   * 1.3.4. Admins shall be able to delete contents of other users.
   * 1.3.5. Admins shall be able to edit contents of other users.
-  * 1.3.6. Admins shall be able to merge their groups with other groups.
 * 1.4. Tag Requirements
   * 1.4.1. Users shall be able to add tags to their contents.
   * 1.4.2. Users shall be able to use tags to search contents.
@@ -99,7 +93,7 @@
   * 1.5.2. The recommendation system shall be able analyze people based on the groups they are part of and suggest similar groups accordingly.
   * 1.5.3. The recommendation system shall be able to suggest similar people to follow each other based on their groups, the content they share and the events they attend.
   * 1.5.4. The recommendation system shall be able to offer events to users based on their past activities and profile.
-  * 1.5.5. The recommendation system shall be able to offer users other users, events and groups based on their location (e.g., most of the participants of a group might live in the same city).
+  * 1.5.5. The recommendation system should be able to offer users other users, events and groups based on their location (e.g., most of the participants of a group might live in the same city).
 * 1.6. Search Requirements
   * 1.6.1. Users shall be able to search for users, groups and tags.
   * 1.6.2. The search system shall work semantically over groups, posts and tags.
@@ -131,5 +125,4 @@
 * 2.6. Database
   * 2.6.1. The database system shall have administrators.
   * 2.6.2. Database tables shall be able to change any time with error-checking to prevent error.
-
   

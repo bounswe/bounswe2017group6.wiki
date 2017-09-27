@@ -10,16 +10,16 @@ Attendants:
     
 Agenda
 
-   Meeting with team.
-   Deciding on scope
-   Revising and updating requirements
-   Preparing questions to customers.
+    Meeting with team.
+    Deciding on scope
+    Revising and updating requirements
+    Preparing questions to customers.
 
 Actions
 
-   List of questions are decided in order to ask customer.
-   Requirements revised and updated.
-   Deciding and talking about infrastructure and frameworks to be used.
+    List of questions are decided in order to ask customer.
+    Requirements revised and updated.
+    Deciding and talking about infrastructure and frameworks to be used.
     
 
 ToDos

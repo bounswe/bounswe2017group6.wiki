@@ -1,1 +1,1 @@
-![Class Diagram](https://github.com/bounswe/bounswe2017group6/blob/master/Class%20Diagram.png)
+![Class Diagram](https://github.com/bounswe/bounswe2017group6/blob/master/resources/Class%20Diagram.png)

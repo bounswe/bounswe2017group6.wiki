@@ -12,12 +12,30 @@
 * [Yusufcan Manav](https://github.com/bounswe/bounswe2017group6/wiki/Yusufcan-Manav)
 * [Alperen Yakut](https://github.com/bounswe/bounswe2017group6/wiki/Alperen-Yakut)
 
-## Meeting Notes
-* [12.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)
-* [16.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.02.2017)
-* [23.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-23.02.2017)
-* [02.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-02.03.2017)
-* [09.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-09.03.2017)
-* [16.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.03.2017)
-* [06.04.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-06.04.2017)
-* [27.09.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-27.09.2017)
+
+## Project Documentation
+- [Requirements](https://github.com/bounswe/bounswe2017group6/wiki/Project-Requirements)
+- [Use Cases](https://github.com/bounswe/bounswe2017group6/wiki/Use-Cases)
+- [Use Case Diagram and Scenarios](https://github.com/bounswe/bounswe2017group6/wiki/Use-Case-Diagram-and-Scenarios)
+- [Class Diagram](https://github.com/bounswe/bounswe2017group6/wiki/Class-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2017group6/wiki/Sequence-Diagrams)
+- [Test Cases](https://github.com/bounswe/bounswe2017group6/wiki/Test-Cases)
+## Mockups
+- [Web Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Web-Mockups)
+- [Mobile Mockups](https://github.com/bounswe/bounswe2017group6/wiki/Mobile-Mockups)
+
+## Planning
+- [Communication Plan](https://github.com/bounswe/bounswe2017group6/wiki/Communication-Plan)
+- [Project Plan](https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan)
+
+## CmpE451 Meeting Notes
+* [Meeting 1 - 27.09.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-27.09.2017)
+
+## CmpE352 Meeting Notes
+* [Meeting 1 - 12.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)
+* [Meeting 2 - 16.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.02.2017)
+* [Meeting 3 - 23.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-23.02.2017)
+* [Meeting 4 - 02.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-02.03.2017)
+* [Meeting 5 - 09.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-09.03.2017)
+* [Meeting 6 - 16.03.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-16.03.2017)
+* [Meeting 7 - 06.04.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-06.04.2017)

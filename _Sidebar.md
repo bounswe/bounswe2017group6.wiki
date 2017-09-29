@@ -55,7 +55,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2017group6/wiki/Communication-Plan)
 
 **Members**
-* [Merve Cerit (Communicator)]()
+* [Merve Cerit (Communicator)](https://github.com/bounswe/bounswe2017group6/wiki/Merve-Cerit)
 * [Gökçe Uludoğan](https://github.com/bounswe/bounswe2017group6/wiki/G%C3%B6k%C3%A7e-Uludo%C4%9Fan)
 * [Baris Ucakturk]()
 * [Onur Orhan]()

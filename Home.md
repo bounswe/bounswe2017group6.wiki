@@ -29,7 +29,6 @@
 - [Project Plan](https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan)
 - [Project Plan CMPE 451](https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan-CMPE-451)
 
-https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan-CMPE-451
 ## CmpE451 Meeting Notes
 * [Meeting 1 - 27.09.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-27.09.2017)
 * [Meeting 2 - 05.10.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-5.10.2017)

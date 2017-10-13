@@ -1,0 +1,1 @@
+You can see out project plan from [here](https://github.com/bounswe/bounswe2017group6/blob/master/resources/InterestHub451.png).

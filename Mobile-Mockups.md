@@ -15,21 +15,29 @@ The login page includes the logo of the app at the top, below this there are "Si
 
 ## 3.User Profile
 
-The profile page includes profile picture and e-mail of the user on the top. Below the this brief information,on the left there are groups that the user joined and on the right there are upcoming events that is marked as going and dates of those events. The user's post are at the below and by scrolling down he/she can display old posts.
+The profile page includes profile picture and e-mail of the user on the top. Below, users can go their timeline, followers or following users page. In the timeline page, users can see the posts that they shared, groups that they participated and their personal informations.
 
-![](http://i.hizliresim.com/4Pkb70.png)
+![](https://i.hizliresim.com/GyPWZ3.png)
 
 ## 4.Follow
 
-The user profile before following includes profile picture and the personal information that the user gives a permission. It is similar to the user profile in general timeline  and other pages (photos,events etc.)can be shown only with permission. After permission, all the hidden timeline and other pages will be shown to the follower.
+### 4.1 Following Users
 
-![](http://i.hizliresim.com/gqA8l2.png)
+In the following users page in the profile page, users can see the users that they follow. Also users can unfollow users from here.
+
+![](https://i.hizliresim.com/Qpv8zv.png)
+
+### 4.2 Followers
+
+In the followers page in the profile page, users can see their followers.
+
+![](https://i.hizliresim.com/OyV88P.png)
 
 
 
 ## 5.Group timeline
-The group timeline includes the standart search, homepage, groups and events buttons. In the middle, there is a big picture of the group, with some information about the group. Below that, the user can make new entries, using this tool. There are contents from past below it. The user can scroll down and click "Load more..." to see older posts.
-![](http://i.hizliresim.com/br2DJm.png)
+The group timeline includes the standart search, homepage, groups and events buttons. In the middle, there is a big picture of the group, with some information about the group. There are contents from past below it. The user can scroll down and click "Load more..." to see older posts. In order to create new post, users must click the + button on the bottom left.
+![](https://i.hizliresim.com/g92vO0.png)
 
 ## 6.User Homepage
 The user homepage includes the standart search, homepage, groups and events buttons. Then, there are posts, which are sent from the users, whom the user follows. These posts may be events, entries or links. There is also "suggested groups" between posts. The user has to see them, if he/she wants to go beyond it. The user can go beyond and see older posts via "Load more..." button.
@@ -63,15 +71,15 @@ Group creation page prompts the necessary information from the user, such as nam
 
 ## 11. Content Creation
 
-Users can create content according to templates designed for it. 
+Users can create content according to templates designed for it. If users want to create new template, they must press the new button
 
-[![Content creation](http://i.hizliresim.com/M044q1.png)](http://hizliresim.com/M044q1)
+[![Content creation](https://i.hizliresim.com/7y7WDL.png)](http://i.hizliresim.com/7y7WDL)
 
 ## 12. Template Creation
 
-Admin can create templates for different type of entries. 
+Users can create templates for different type of entries. 
 
-[![Template Creation](http://i.hizliresim.com/NpJJMa.png)](http://hizliresim.com/NpJJMa)
+[![Template Creation](https://i.hizliresim.com/GyPWm3.png)](http://i.hizliresim.com/GyPWm3)
 
 ## 13. Annotation
 

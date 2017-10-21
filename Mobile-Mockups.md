@@ -67,7 +67,7 @@ Upcoming event includes two main page for users and groups.
 
 When the guest wants to make search with the keywords, the nearest keywords will show up below the search bar, the guest will choose the desired keyword and the results will show up the screen.
 
-![](http://i.hizliresim.com/7qbMRr.png)
+![](https://i.hizliresim.com/6y9rGE.png)
 
 ## 11.Group Creation
 

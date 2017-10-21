@@ -58,7 +58,7 @@ The guest timeline page includes sign up and log in buttons at the top for the p
 
 ![](http://i.hizliresim.com/m3z1v2.png)
 ## 9.Upcoming Events
-
+Upcoming event includes two main page for users and groups.
 ### 9.1 Upcoming Events for User
 ![](https://i.hizliresim.com/Oy0VZ3.png)
 ### 9.2 Upcoming Events for Group

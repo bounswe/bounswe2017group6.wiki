@@ -57,32 +57,37 @@ The reported posts section is also slider and admin can user this area such as m
 The guest timeline page includes sign up and log in buttons at the top for the people who wants to look more closely to the timeline or search results and make comments. Below these log in and sign up buttons, there will be an search bar(in first picture there are no search action, just showing the timeline for guest in general) and the latest posts that users posted. If the guest wants to surf in the timeline more, "Load More..." button uploads the older posts to the screen.
 
 ![](http://i.hizliresim.com/m3z1v2.png)
+## 9.Upcoming Events
 
-## 9.Search Results
+### 9.1 Upcoming Events for User
+![](https://i.hizliresim.com/Oy0VZ3.png)
+### 9.2 Upcoming Events for Group
+![](https://i.hizliresim.com/lbd3rl.png) 
+## 10.Search Results
 
 When the guest wants to make search with the keywords, the nearest keywords will show up below the search bar, the guest will choose the desired keyword and the results will show up the screen.
 
 ![](http://i.hizliresim.com/7qbMRr.png)
 
-## 10.Group Creation
+## 11.Group Creation
 
 Group creation page prompts the necessary information from the user, such as name, description, icon, tags and settings of this group. User can write and choose whatever they want. They can create group through this page.
 
 ![](http://i.hizliresim.com/p0ozEn.png)
 
-## 11. Content Creation
+## 12. Content Creation
 
 Users can create content according to templates designed for it. If users want to create new template, they must press the new button
 
 [![Content creation](https://i.hizliresim.com/7y7WDL.png)](http://i.hizliresim.com/7y7WDL)
 
-## 12. Template Creation
+## 13. Template Creation
 
 Users can create templates for different type of entries. 
 
 [![Template Creation](https://i.hizliresim.com/GyPWm3.png)](http://i.hizliresim.com/GyPWm3)
 
-## 13. Annotation
+## 14. Annotation
 
 If User wants to add annotation to a image (profile image, image for post and so forth...) , there will be an annotation space to write annotations to a image.
 

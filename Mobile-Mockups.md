@@ -9,7 +9,7 @@ The sign-up page includes the logo of the app at the top, and 4 fields that user
 The login page includes the logo of the app at the top, below this there are "Sign in with Facebook" and "Sign in with Google" buttons. At the second half of the page, email and password fields are appear. Under the fields, there is "sign in" button. At the bottom there is a link to sign-up page for users who don't have an account yet.
 
 
-![](http://i.hizliresim.com/p0oz5N.png)
+![](https://i.hizliresim.com/o6jEbX.png)
 
 --
 

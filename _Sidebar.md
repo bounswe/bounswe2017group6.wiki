@@ -45,6 +45,7 @@
 **Meeting Notes (451)** 
 * [Meeting Note #1](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-27.09.2017)
 * [Meeting Note #2](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-5.10.2017)
+* [Meeting Note #3](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note---19.10.2017)
 
 **Testing**
 * [Test Cases](https://github.com/bounswe/bounswe2017group6/wiki/Test-Cases)

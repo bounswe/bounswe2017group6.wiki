@@ -33,6 +33,11 @@ In the followers page in the profile page, users can see their followers.
 
 ![](https://i.hizliresim.com/OyV88P.png)
 
+### 4.3 Following Groups
+
+One can see the following groups of another person.
+
+![](https://i.hizliresim.com/g9q2Gb.png)
 
 
 ## 5.Group timeline

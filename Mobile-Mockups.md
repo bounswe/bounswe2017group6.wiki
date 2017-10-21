@@ -38,7 +38,8 @@ In the followers page in the profile page, users can see their followers.
 ## 5.Group timeline
 The group timeline includes the standart search, homepage, groups and events buttons. In the middle, there is a big picture of the group, with some information about the group. There are contents from past below it. The user can scroll down and click "Load more..." to see older posts. In order to create new post, users must click the + button on the bottom left.
 ![](https://i.hizliresim.com/g92vO0.png)
-
+###  5.1 Group List
+![](https://i.hizliresim.com/6y9rR9.png)
 ## 6.User Homepage
 The user homepage includes the standart search, homepage, groups and events buttons. Then, there are posts, which are sent from the users, whom the user follows. These posts may be events, entries or links. There is also "suggested groups" between posts. The user has to see them, if he/she wants to go beyond it. The user can go beyond and see older posts via "Load more..." button.
 ![](https://i.hizliresim.com/vJbZ0r.png)

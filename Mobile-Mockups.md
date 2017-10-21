@@ -41,7 +41,7 @@ The group timeline includes the standart search, homepage, groups and events but
 
 ## 6.User Homepage
 The user homepage includes the standart search, homepage, groups and events buttons. Then, there are posts, which are sent from the users, whom the user follows. These posts may be events, entries or links. There is also "suggested groups" between posts. The user has to see them, if he/she wants to go beyond it. The user can go beyond and see older posts via "Load more..." button.
-![](http://i.hizliresim.com/dP23kp.png)
+![](https://i.hizliresim.com/vJbZ0r.png)
 
 ## 7.Admin Control Panel
 Admin control panel has three main parts first is groups members, the second is member request and third is reported posts from users, In this panel admin can see all members and search a member in memberlist. In addition to this, admin can also control the membership request for the group by approving or rejecting. The other function of admin for this panel is deleting or approving reported posts from user.

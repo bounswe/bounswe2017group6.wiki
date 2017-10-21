@@ -97,3 +97,9 @@ Users can create templates for different type of entries.
 If User wants to add annotation to a image (profile image, image for post and so forth...) , there will be an annotation space to write annotations to a image.
 
 [![image](http://i.hizliresim.com/r3vvA3.png)](http://hizliresim.com/r3vvA3)
+
+## 15.Side bar
+
+Side bar includes settings and log out features in addition to profile and groups information.
+
+[![image](https://i.hizliresim.com/yzEND7.png)](https://i.hizliresim.com/yzEND7.png)

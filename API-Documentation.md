@@ -16,7 +16,7 @@ Note: `:id` is optional, it is required for PUT and DELETE. If you would like to
 - id: Identifier of that text.
 
 ### Example Request
-GET http://127.0.0.1:8000/dummy/
+GET http://34.209.230.231:8000/dummy/
 
 ### Example Response
 `[

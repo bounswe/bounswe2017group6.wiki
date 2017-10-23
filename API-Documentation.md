@@ -1,3 +1,7 @@
+# About
+API is currently running. You may reach from [here](http://34.209.230.231:8000).
+Address: http://34.209.230.231:8000
+
 # Endpoints
 ## /dummy/:id
 Provides GET, POST, PUT, DELETE functionality for DummyText model.

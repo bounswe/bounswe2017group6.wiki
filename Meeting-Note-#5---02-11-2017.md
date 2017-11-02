@@ -20,7 +20,7 @@ Everyone in the team.
 * Team determined to prepare project document via opening online document to work collaboratively.
 
 
-## ToDos
+## To-Dos
 
 * Preparing project documents until deadline.
 * Solving bugs and unintended mistakes for all parts(Backend / Frontend / Android) according to feedbacks.

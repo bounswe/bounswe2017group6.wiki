@@ -12,7 +12,7 @@ Everyone in the team.
 ## Agenda
 
 * Revising pros and cons of presentation. 
-* Evaluating comment of customer.
+* Evaluating comments of customer.
 * Deciding what should be done in future.
  
 ## Actions

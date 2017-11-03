@@ -44,7 +44,7 @@
         * **1.1.1.2.5.1** Users shall be able to see the public content shared by other users they follow, if the content is in a public group.
       * **1.1.1.2.6** Users shall be able to provide semantic tags for community items.         
       * **1.1.1.2.7** Users should be able to specify what information is visible to others via privacy settings.
-      * **1.1.1.2.8** Users shall be able to create templates for their groups with text, number,date, image or video fields.
+      * **1.1.1.2.8** Users shall be able to create templates for their groups with options of text, multimedia(image,video,url), dropdown list, poll, radio button, check button and date.
       * **1.1.1.2.9** Users shall be able to edit their own templates.
     * **1.1.1.3 Guest Activity**
       * **1.1.1.3.1** Guests shall be able to use the search functionality for groups and people.
@@ -90,6 +90,9 @@
   * **1.2.1 Template Requirements**
     * **1.2.1.1** The system shall be able to provide default templates for groups, events and posts. 
     * **1.2.1.2** The system shall be able to show the templates based on popularity while creating posts, groups or events.
+    * **1.2.1.3** The default template shall be able to include a text field for title of the post, a text field for the description of the post and an image attachment option.
+    * **1.2.1.4** The system shall be able to give options to users for template creation. These options shall be text, multimedia(image,video,url), dropdown list, poll, radio button, check button and date.
+
   * **1.2.2 Recommendation Requirements**
     * **1.2.2.1** The recommendation system shall be able to relate similar tags and offer content based on tags.
     * **1.2.2.2** The recommendation system shall be able to analyze people based on the groups they are part of and suggest similar groups accordingly.

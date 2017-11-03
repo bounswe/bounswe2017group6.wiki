@@ -27,6 +27,9 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2017group6/wiki/Communication-Plan)
 - [Project Plan](https://github.com/bounswe/bounswe2017group6/wiki/Project-Plan)
 
+##Customer Milestone Reports
+* [Milestone 1 - 02.11.2017](https://github.com/bounswe/bounswe2017group6/Milestone-Report.pdf)
+
 ## CmpE451 Meeting Notes
 * [Meeting 1 - 27.09.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-27.09.2017)
 * [Meeting 2 - 05.10.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-5.10.2017)

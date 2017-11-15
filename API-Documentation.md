@@ -12,7 +12,7 @@ In order to make it clear, let's take a look at our data structure for the custo
 - Component: This table stores the components of contents. It will be inherited to provide components with different functionality. It basically has an id, order, component_type, type_data. id, order and component_type fields are same for any type of component. However, type_data field will be changed from type to type. When you are creating, updating or retrieving a component object you don't need to worry about different component types and their contents you just need to specify their content inside the type_data field(for more details please see the /component endpoint).
 
 ## /component/:id
-Provides GET, POST, PUT, DELETE functionality for Content model.
+Provides GET, POST (PUT, DELETE !!NOT YET!!) functionality for Content model.
 
 ### Resource URL
 http://34.209.230.231:8000/component/:id
@@ -60,7 +60,7 @@ GET http://34.209.230.231:8000/component/26
 
 
 ## /content/:id
-Provides GET, POST, PUT, DELETE functionality for Content model.
+Provides GET, POST (PUT, DELETE !!NOT YET!!) functionality for Content model.
 
 ### Resource URL
 http://34.209.230.231:8000/content/:id

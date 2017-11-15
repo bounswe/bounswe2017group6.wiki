@@ -171,6 +171,7 @@ GET http://34.209.230.231:8000/content-type/1
 
 
 ## /group-contents/:id
+This endpoint is almost same with /content/:id (please see there for details).
 Provides GET, POST functionality for Content model in specified group.
 
 ### Resource URL

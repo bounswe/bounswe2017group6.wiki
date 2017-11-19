@@ -3,6 +3,22 @@ API is currently running. You may reach from [here](http://34.209.230.231:8000).
 
 Address: http://34.209.230.231:8000
 
+For the endpoints that require authentication, you must add followings to the header of your requests.
+
+`Authorization: Bearer <token>`
+
+For more details, please search the _Bearer Authentication_.
+
+Example requests are given on the following pages.
+
+- [User Related Endpoints](https://documenter.getpostman.com/view/3174408/user/7E8hw2L)
+- [Component Related Endpoints](https://documenter.getpostman.com/view/3174408/component/77pXfNz)
+- [Content Type Related Endpoints](https://documenter.getpostman.com/view/3174408/content-type/7E8hw2M)
+- [Content Related Endpoints](https://documenter.getpostman.com/view/3174408/content/7E8hw2N)
+- [Group Related Endpoints](https://documenter.getpostman.com/view/3174408/group/7E8hw2P)
+- [Comment&Vote Related Endpoints](https://documenter.getpostman.com/view/3174408/comment-and-vote/7E8hvwu)
+- [Tag Related Endpoints](https://documenter.getpostman.com/view/3174408/tags/7E8hw2Q)
+
 ----------------------------------------------------------------------------------------
 
 ## Components & Contents

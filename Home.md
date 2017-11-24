@@ -36,6 +36,7 @@
 * [Meeting 3 - 19.10.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note---19.10.2017)
 * [Meeting 4 - 31.10.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-31.10.2017)
 * [Meeting 5 - 02.11.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-%235)
+* [Meeting 6 - 23.11.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-6---23.11.2017)
 
 ## CmpE352 Meeting Notes
 * [Meeting 1 - 12.02.2017](https://github.com/bounswe/bounswe2017group6/wiki/First-Meeting-12.02.2017)

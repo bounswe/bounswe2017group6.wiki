@@ -27,7 +27,7 @@ Actions
 
 ToDos
 
-    Creating sladck channels
+    Creating slack channels
     Updating project plan
     Updating requirements
     Review and update mock-ups

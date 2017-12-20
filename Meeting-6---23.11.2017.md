@@ -1,6 +1,6 @@
 # MEETING NOTE 6
 
-Date: 23.11.2017 - Thusrday
+Date: 23.11.2017 - Thursday
 
 Time: 14.00-14.30
 

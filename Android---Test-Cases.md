@@ -208,27 +208,41 @@
 
 ## Test Case ID: 6
 
-**Test Priority:** Medium
+**Test Priority:** High
 
-**Module Name:** Sign Up
+**Module Name:** Template
 
-**Test Title:** Sign Up with Facebook
+**Test Title:** Creating template
 
-**Purpose:** Testing if the Sign Up with facebook functionality works as intended
+**Purpose:** Testing whether the user creates template succesfully or not.
 
 **Related Requirements:** 1.1.1.2
 
-**Test Designed By:** Yusufcan Manav
+**Test Designed By:** Baris Ucakturk
 
-**Test Design Date:** 09/05/2017
+**Test Design Date:** 01/01/2018
 
-**Pre-conditions:** No
+**Pre-conditions:** User must be joined to the corresponding group.
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Open website's homepage | N/A | On the bottom sign up section appears. | N/A | N/A | N/A |
-| 2 | Click Connect with Facebook  | N/A | A facebook pop up should appear. | N/A | N/A | N/A |
-| 3 | Click OK in this pop up  | N/A | Redirected to the home page | N/A | N/A | N/A |
+| 1 | Click on "Templates" button| N/A | Templates page opens. | N/A | N/A | N/A |
+| 2 | Click on "New Template" button| N/A | Template creation page opens. | N/A | N/A | N/A |
+| 3 | Type content name  | "Location" | N/A | N/A | N/A | N/A |
+| 4 | Click on "Add field"  | N/A | Fields pop-up opens | N/A | N/A | N/A |
+| 5 | Click "Text" to select field type  | N/A | Location field are created. | N/A | N/A | N/A |
+| 6 | Click on "Add field"  | N/A | Fields pop-up opens | N/A | N/A | N/A |
+| 7 | Click "Image" to select field type  | N/A | Image field is created. | N/A | N/A | N/A |
+| 8 | Click on "Add field"  | N/A | Fields pop-up opens | N/A | N/A | N/A |
+| 9 | Click "Dropdown" to select field type  | N/A | Dropdown field is created. | N/A | N/A | N/A |
+| 10 | Type name for dropdown  | "Eligible to private park" | N/A | N/A | N/A | N/A |
+| 11 | Type values for dropdown  | "yes,no" | N/A | N/A | N/A | N/A |
+| 12 | Click "Next" button to create dropdown  | N/A | Dropdown is created. | N/A | N/A | N/A |
+| 13 | Click "Checkbox" to select field type  | N/A | Checkbox field is created. | N/A | N/A | N/A |
+| 14 | Type name for checkbox | "Foods" | N/A | N/A | N/A | N/A |
+| 15 | Type values for checkbox| "Thai,Italian,Mexican" | N/A | N/A | N/A | N/A |
+| 16 | Click "Next" button to create checkbox| N/A | Checkbox is created. | N/A | N/A | N/A |
+| 17 | Click "Create" button to create template | N/A | Template is created | N/A | N/A | N/A |
 
 
-**Post-Conditions:** A new account is created if this given facebook account doesn't have an account related to it.
+**Post-Conditions:** A template is created in terms of the user's interest.

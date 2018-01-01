@@ -79,24 +79,28 @@
 
 **Purpose:** Testing if the logging in to the system works
 
-**Related Requirements:** 1.1.1.3, 1.1.1.4
+**Related Requirements:** 1.1.1.1.3
 
-**Test Designed By:** Yağmur Ceren Dardağan
+**Test Designed By:** Merve Cerit
 
-**Test Design Date:** 08/05/2017
+**Test Design Date:** 01/01/2018
 
-**Pre-conditions:** Having an account on InterestHub.
+**Test Executed By:** 
+
+**Test Execution Date:** 
+
+**Pre-conditions:** System should be up and running. User should have an account.
 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Locate the login bar on the screen | N/A | N/A | N/A | N/A | N/A |
-| 2 | Type e-mail address  | "example@outlook.com" | N/A | N/A | N/A | N/A |
+| 1 | Locate the email and password fields on the screen | N/A | N/A | N/A | N/A | N/A |
+| 2 | Type e-mail address  | "simge@gmail.com" | N/A | N/A | N/A | N/A |
 | 3 | Type password  | "123456" | N/A | N/A | N/A | N/A |
-| 4 | Press enter | N/A | Redirected to the home page | N/A | N/A | N/A |
+| 4 | Press Sign in | N/A | Redirected to the home page | N/A | N/A | N/A |
 
 
-**Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "E-mail or password is not correct." on the page, otherwise he/she will be directed to the home page .
+**Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "Login Failed" on the page, otherwise he/she will be directed to the home page .
 
 
 ## Test Case ID: 4

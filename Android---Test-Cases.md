@@ -60,7 +60,7 @@
 | 3 | Enter group's description.  |"Latest news from cryptocurrency." | N/A  | N/A  | N/A | N/A |
 | 4 | Click "Tag" button to write related information about group.  | "#Bitcoin, #Blockchain" | N/A  | N/A | N/A | N/A|
 | 5 | Choose privacy, public or private.  | privacy= "public"  | N/A  | N/A | N/A | N/A
-| 6 | Click "Create" button. | N/A  | The new public group Cyryptocurrencies' page opens.| N/A | N/A | N/A
+| 6 | Click "Create" button. | N/A  | The new public group Cryptocurrencies' page opens.| N/A | N/A | N/A
 
 **Post-conditions:** A new group "Cryptocurrencies" is created. The founder of the group is a moderator.
 

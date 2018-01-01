@@ -73,7 +73,7 @@
 
 **Test Priority:** High
 
-**Module Name:** Log in
+**Module Name:** Sign-up and Login
 
 **Test Title:** Logging in InterestHub.
 
@@ -95,7 +95,7 @@
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Locate the email and password fields on the screen | N/A | N/A | N/A | N/A | N/A |
-| 2 | Type e-mail address  | "simge@gmail.com" | N/A | N/A | N/A | N/A |
+| 2 | Type e-mail address  | "simgegirgin" | N/A | N/A | N/A | N/A |
 | 3 | Type password  | "123456" | N/A | N/A | N/A | N/A |
 | 4 | Press Sign in | N/A | Redirected to the home page | N/A | N/A | N/A |
 
@@ -107,19 +107,23 @@
 
 **Test Priority:** High
 
-**Module Name:** Tag
+**Module Name:** Search
 
-**Test Title:** Tagging item while creating.
+**Test Title:** Search Group and User
 
-**Purpose:** Testing whether a user can tag an item while creating it.
+**Purpose:** Testing whether a user can search for a user and group
 
-**Related Requirements:** 1.1.1.3, 1.1.1.4
+**Related Requirements:** 1.1.1.2.4 
 
-**Test Designed By:** Yusuf Hakan Kalayci
+**Test Designed By:** Merve Cerit
 
-**Test Design Date:** 09/05/2017
+**Test Design Date:** 01/01/2018
 
-**Pre-conditions:** User must be logged in to InterestHub.
+**Test Executed By:** 
+
+**Test Execution Date:** 
+
+**Pre-conditions:** System should be up and running. User should be registered and logged in. Groups of Cambodia Backpackers and BJK should exist in the system. Users barisu and kral should exist in the system.
 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |

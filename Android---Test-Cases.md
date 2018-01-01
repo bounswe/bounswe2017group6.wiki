@@ -41,29 +41,28 @@
 
 **Related Requirements:** 1.1.2.3
 
-**Test Designed By:** Berkay Kozan
+**Test Designed By:** Baris Ucakturk
 
-**Test Design Date:** 08/05/2017
+**Test Design Date:** 01/01/2018
 
-**Test Executed By:** N/A
+**Test Executed By:** 
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 
 
-**Pre-conditions:** User must be a registered user.
+**Pre-conditions:** User must be a registered with e-mail, username and password.
 
 
 | Steps | Test Steps | Test Data| Expected Result | Actual Result| Status(Pass/Fail)| Notes|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Click "Create Group" button on homepage.  | N/A  | Group creation page opens.  | N/A | N/A | N/A|
-| 2 | Enter a group name.  | "Go lovers" | N/A  | N/A | N/A | N/A|
-| 3 | Enter group's description.  |"This group brings Go players together." | N/A  | N/A  | N/A | N/A |
-| 4 | Click "Enter an URL" button in "Group Icon" section.  | N/A | URL pop-up of InterestHub opens. | N/A | N/A | N/A|
-| 5 | Enter an URL.  | "https://assets.wired.com/photos/w_1440/wp-content/uploads/2016/01/DeepMind_Go_Press_3.jpg" | N/A | N/A | N/A | N/A|
-| 6 | Enter tags.  | "#Brainy, #Fun"  | N/A  | N/A | N/A | N/A
-|7| Choose privacy, public or private.  | privacy= "public"  | N/A  | N/A | N/A | N/A
-|8| Click "Create" button. | N/A  | The new public group Go lovers's page opens.| N/A | N/A | N/A
+| 1 | Click "Group" button on homepage.  | N/A  | Groups page opens.  | N/A | N/A | N/A|
+| 2 | Click Group creation button.  | Group creation page opens. | N/A  | N/A | N/A | N/A|
+| 3 | Enter group's name.  |"Cryptocurrencies." | N/A  | N/A  | N/A | N/A |
+| 3 | Enter group's description.  |"Latest news from cryptocurrency." | N/A  | N/A  | N/A | N/A |
+| 4 | Click "Tag" button to write related information about group.  | "#Bitcoin, #Blockchain" | N/A  | N/A | N/A | N/A|
+| 5 | Choose privacy, public or private.  | privacy= "public"  | N/A  | N/A | N/A | N/A
+| 6 | Click "Create" button. | N/A  | The new public group Cyryptocurrencies' page opens.| N/A | N/A | N/A
 
-**Post-conditions:** A new group "Go lovers" is created. The founder of the group is a moderator.
+**Post-conditions:** A new group "Cryptocurrencies" is created. The founder of the group is a moderator.
 
 
 

@@ -94,10 +94,10 @@
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Locate the email and password fields on the screen | N/A | N/A | N/A | N/A | N/A |
-| 2 | Type e-mail address  | "simgegirgin" | N/A | N/A | N/A | N/A |
-| 3 | Type password  | "123456" | N/A | N/A | N/A | N/A |
-| 4 | Press Sign in | N/A | Redirected to the home page | N/A | N/A | N/A |
+| 1 | Locate the email and password fields on the screen | N/A | N/A | | |  |
+| 2 | Type e-mail address  | "simgegirgin" | N/A |  | |  |
+| 3 | Type password  | "123456" | N/A | | | |
+| 4 | Press Sign in | N/A | Redirected to the home page | | |  |
 
 
 **Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "Login Failed" on the page, otherwise he/she will be directed to the home page .
@@ -128,13 +128,16 @@
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Browse the post creation page | N/A | N/A | N/A | N/A | N/A |
-| 2 | Fill the post creation form.  | Yurdumun sairleri kosesine uzun zamandir siir yazip gonderen bir robot var. | N/A | N/A | N/A | N/A |
-| 3 | Add tags to post | tags = "siir, AI, YapayZeka" | N/A | N/A | N/A | N/A |
-| 4 | Click the create button |  | The post is created with tags siir, AI and YapayZeka. | N/A | N/A | N/A |
+| 1 | Click magnifier button on the screen (upper right) | N/A |List of groups and Users should be seen. | |  | |
+| 2 | Type search keyword  | Cam | Cambodia Backpackers should be seen in the group list. There should be no user listed in the user list. |  |  |  |
+| 3 | Click to Cambodia Backpackers | N/A | User is redirected to the group profile of Cambodia Backpackers | | |  |
+| 4 | Click the left arrow button on the screen | N/A | User is redirected to timeline.|  | | |
+| 5 | Click magnifier button on the screen (upper right) | N/A |List of groups and Users should be seen. | |  | |
+| 6 | Type search keyword  | Bar | No groups should be listed in the group list. barisu should be seen in the user list. |  |  |  |
+| 7 | Click to barisu | N/A | User is redirected to the profile of the user : barisu | | |  |
+| 8 | Click the left arrow button on the screen | N/A | User is redirected to timeline.|  | | |
 
-
-**Post-Conditions:** A new content is created and published on the group. All relations between post, user and tags are established in the database.
+**Post-Conditions:** 
 
 
 ## Test Case ID: 5

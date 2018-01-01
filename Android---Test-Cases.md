@@ -2,31 +2,34 @@
 
 **Test Priority:** High
 
-**Module Name:** Searching
+**Module Name:** Sign-up and Login
 
-**Test Title:** Searching for an item
+**Test Title:** Sign-up
 
-**Purpose:** Testing if the searching functionality works as intended
+**Purpose:** Testing if the a user can sign-up without any problem
 
-**Related Requirements:** 1.6.1, 1.6.2, 1.6.3
+**Related Requirements:** 1.1.1.1.1
 
-**Test Designed By:** Muhammed Fatih Balın
+**Test Designed By:** Merve Cerit
 
-**Test Design Date:** 08/05/2017
+**Test Design Date:** 01/01/2018
 
-**Pre-conditions:** The search bar should be visible
+**Test Executed By:** 
 
+**Test Execution Date:** 
+
+**Pre-conditions:** The system should be up and running.
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Locate the search box on the screen | N/A | N/A | N/A | N/A | N/A |
-| 2 | Type the search word | "Go Lovers" | N/A | N/A | N/A | N/A |
-| 3 | Choose the search by groups option | N/A | N/A | N/A | N/A | N/A |
-| 4 | Press enter | N/A | Search results are shown | N/A | N/A | N/A |
+| 1 | Locate and Click to 'Sign Up!'button in the screen | N.A. | New Page with Empty Fields are shown | | |  |
+| 2 | Enter the name,surname,about,phone,username, e-mail, and password. | Simge,Girgin,Civil Engineer, 05424424242,simgegirgin,simge@gmail.com, 123456 | N.A |  |  | |
+| 3 | Click Add Interest button| N.A |Pop-up is opened| |  |  |
+| 4 | Search for interest| "Civil E" |Civil Engineering should be seen in the list| |  |  |
+| 5 | Add the selected interest by selecting the Civil Engineering clicking OK |N.A | Pop-up is closed, Civil Engineering with red text is shown below | | |  |
+| 5 | Click Sign up button |N.A |Sign in page is opened. | | |  |
 
-
-**Post-Conditions:** If a group called "Go Lovers" exists, it should be visible on the screen at the top and any other relevant groups should also be listed.
-
+**Post-Conditions:** N.A
 
 
 ## Test Case ID: 2

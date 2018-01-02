@@ -2,34 +2,66 @@
 
 **Test Priority:** High
 
-**Module Name:** Searching
+**Module Name:** Sign Up
 
-**Test Title:** Searching for an item
+**Test Title:** Sign Up
 
-**Purpose:** Testing if the searching functionality works as intended
+**Purpose:** Testing if the Sign Up functionality works as intended
 
-**Related Requirements:** 1.6.1, 1.6.2, 1.6.3
+**Related Requirements:** 1.1.1.1
 
-**Test Designed By:** Muhammed Fatih Balın
+**Test Designed By:** Yusufcan Manav
+
+**Test Design Date:** 09/05/2017
+
+**Pre-conditions:** No
+
+| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Open website's homepage | N/A | On the bottom sign up section appears. | N/A | N/A | N/A |
+| 2 | Type e-mail address  | "example@outlook.com" | N/A | N/A | N/A | N/A |
+| 3 | Type password  | "123456" | N/A | N/A | N/A | N/A |
+| 4 | Type name  | "test" | N/A | N/A | N/A | N/A |
+| 5 | Type last name  | "case" | N/A | N/A | N/A | N/A |
+| 6 | Enter birth day  | "01/01/1990" | N/A | N/A | N/A | N/A |
+| 7 | Select gender  | From the dropdown | N/A | N/A | N/A | N/A |
+| 8 | Press enter | N/A | Redirected to the home page | N/A | N/A | N/A |
+
+
+**Post-Conditions:** A new account is created if this given e-mail doesn't have an account related to it.
+
+
+## Test Case ID: 2
+
+**Test Priority:** High
+
+**Module Name:** Log in
+
+**Test Title:** Logging in InterestHub.
+
+**Purpose:** Testing if the logging in to the system works
+
+**Related Requirements:** 1.1.1.3, 1.1.1.4
+
+**Test Designed By:** Yağmur Ceren Dardağan
 
 **Test Design Date:** 08/05/2017
 
-**Pre-conditions:** The search bar should be visible
+**Pre-conditions:** Having an account on InterestHub.
 
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Locate the search box on the screen | N/A | N/A | N/A | N/A | N/A |
-| 2 | Type the search word | "Go Lovers" | N/A | N/A | N/A | N/A |
-| 3 | Choose the search by groups option | N/A | N/A | N/A | N/A | N/A |
-| 4 | Press enter | N/A | Search results are shown | N/A | N/A | N/A |
+| 1 | Locate the login bar on the screen | N/A | N/A | N/A | N/A | N/A |
+| 2 | Type username  | "admin" | N/A | N/A | N/A | N/A |
+| 3 | Type password  | "4dm1np4ss" | N/A | N/A | N/A | N/A |
+| 4 | Press enter | N/A | Redirected to the home page | N/A | N/A | N/A |
 
 
-**Post-Conditions:** If a group called "Go Lovers" exists, it should be visible on the screen at the top and any other relevant groups should also be listed.
+**Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "E-mail or password is not correct." on the page, otherwise he/she will be directed to the home page .
 
 
-
-## Test Case ID: 2
+## Test Case ID: 3
 
 **Test Priority:** High
 
@@ -54,60 +86,32 @@
 
 | Steps | Test Steps | Test Data| Expected Result | Actual Result| Status(Pass/Fail)| Notes|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Click "Create Group" button on homepage.  | N/A  | Group creation page opens.  | N/A | N/A | N/A|
+| 1 | Click "Create Group" button on homepage.  | N/A  | Group creation pop-up opens.  | N/A | N/A | N/A|
 | 2 | Enter a group name.  | "Go lovers" | N/A  | N/A | N/A | N/A|
 | 3 | Enter group's description.  |"This group brings Go players together." | N/A  | N/A  | N/A | N/A |
-| 4 | Click "Enter an URL" button in "Group Icon" section.  | N/A | URL pop-up of InterestHub opens. | N/A | N/A | N/A|
-| 5 | Enter an URL.  | "https://assets.wired.com/photos/w_1440/wp-content/uploads/2016/01/DeepMind_Go_Press_3.jpg" | N/A | N/A | N/A | N/A|
-| 6 | Enter tags.  | "#Brainy, #Fun"  | N/A  | N/A | N/A | N/A
-|7| Choose privacy, public or private.  | privacy= "public"  | N/A  | N/A | N/A | N/A
-|8| Click "Create" button. | N/A  | The new public group Go lovers's page opens.| N/A | N/A | N/A
+| 4 | Click "Select the file" button in "Group Logo" section.  | N/A | File selection pop-up opens | N/A | N/A | N/A|
+| 5 | Select an image file  | *.jpg/*.png | N/A | N/A | N/A | N/A|
+| 6 | Click "Select the file" button in "Group Cover" section.  | N/A | File selection pop-up opens | N/A | N/A | N/A|
+| 7 | Select an image file  | *.jpg/*.png | N/A | N/A | N/A | N/A|
+| 8 | Enter tag.  | "Brainy"  | N/A  | N/A | N/A | N/A
+| 9 | Select the tag from the list | N/A | N/A  | N/A | N/A | N/A
+| 10 | Choose privacy, public or private.  | privacy= "public"  | N/A  | N/A | N/A | N/A
+| 11 | Click "Create" button. | N/A  | The new public group Go lovers's page opens.| N/A | N/A | N/A
 
 **Post-conditions:** A new group "Go lovers" is created. The founder of the group is a moderator.
-
-
-
-## Test Case ID: 3
-
-**Test Priority:** High
-
-**Module Name:** Log in
-
-**Test Title:** Logging in InterestHub.
-
-**Purpose:** Testing if the logging in to the system works
-
-**Related Requirements:** 1.1.1.3, 1.1.1.4
-
-**Test Designed By:** Yağmur Ceren Dardağan
-
-**Test Design Date:** 08/05/2017
-
-**Pre-conditions:** Having an account on InterestHub.
-
-
-| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Locate the login bar on the screen | N/A | N/A | N/A | N/A | N/A |
-| 2 | Type e-mail address  | "example@outlook.com" | N/A | N/A | N/A | N/A |
-| 3 | Type password  | "123456" | N/A | N/A | N/A | N/A |
-| 4 | Press enter | N/A | Redirected to the home page | N/A | N/A | N/A |
-
-
-**Post-Conditions:** If his/her email or password do not match with any account's email and password in database, it will appear an error message "E-mail or password is not correct." on the page, otherwise he/she will be directed to the home page .
 
 
 ## Test Case ID: 4
 
 **Test Priority:** High
 
-**Module Name:** Tag
+**Module Name:** Template
 
-**Test Title:** Tagging item while creating.
+**Test Title:** Template Creation.
 
-**Purpose:** Testing whether a user can tag an item while creating it.
+**Purpose:** Testing whether a user can create a template in a group.
 
-**Related Requirements:** 1.1.1.3, 1.1.1.4
+**Related Requirements:** 1.1.1.2.8
 
 **Test Designed By:** Yusuf Hakan Kalayci
 
@@ -118,24 +122,32 @@
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Browse the post creation page | N/A | N/A | N/A | N/A | N/A |
-| 2 | Fill the post creation form.  | Yurdumun sairleri kosesine uzun zamandir siir yazip gonderen bir robot var. | N/A | N/A | N/A | N/A |
-| 3 | Add tags to post | tags = "siir, AI, YapayZeka" | N/A | N/A | N/A | N/A |
-| 4 | Click the create button |  | The post is created with tags siir, AI and YapayZeka. | N/A | N/A | N/A |
+| 1 | Browse the "Go lovers" group page | N/A | N/A | N/A | N/A | N/A |
+| 2 | Click the new template button  | N/A | N/A | N/A | N/A | N/A |
+| 3 | Fill the template name | "Game" | N/A | N/A | N/A | N/A |
+| 4 | Fill the name of the first component | "Name" | N/A | N/A | N/A | N/A |
+| 5 | Select the type of the first component | Text | N/A | N/A | N/A | N/A |
+| 6 | Click add fields button | N/A | New empty component is created| N/A | N/A | N/A |
+| 7 | Fill the name of the second component | "How many people can play" | N/A | N/A | N/A | N/A |
+| 8 | Select the type of the first component | Dropdown| N/A | N/A | N/A | N/A |
+| 9 | Fill the first selection of the component | "1-3"| N/A | N/A | N/A | N/A |
+| 10 | Click add selection button | N/A| New empty selection should appear | N/A | N/A | N/A |
+| 11 | Fill the second selection of the component | "3+"| N/A | N/A | N/A | N/A |
+| 12 | Click the create button | N/A | The template is created. | N/A | N/A | N/A |
 
 
-**Post-Conditions:** A new content is created and published on the group. All relations between post, user and tags are established in the database.
+**Post-Conditions:** A new template is created in the group users can use this template to create content.
 
 
 ## Test Case ID: 5
 
 **Test Priority:** High
 
-**Module Name:** Group
+**Module Name:** Content
 
-**Test Title:** Creating a new event
+**Test Title:** Creating a new content
 
-**Purpose:** Testing if user be able to create event succefully
+**Purpose:** Testing if user be able to create content succefully
 
 **Related Requirements:** 1.2.5.3
 
@@ -148,74 +160,43 @@
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Open group's home page | N/A | "Create Event" is appeared. | N/A | N/A | N/A |
-| 2 | Click the "create event" button  | N/A | Event creation page opens | N/A | N/A | N/A |
-| 3 | Enter event name | SpringFest | N/A | N/A | N/A | N/A |
-| 4 | Enter event description | Come and join us to enjoy great concerts | N/A | N/A | N/A | N/A |
-| 4 | Enter event date and time | 18-05-2017 | N/A | N/A | N/A | N/A |
-| 4 | Enter event place | Boğaziçi University | N/A | N/A | N/A | N/A |
-| 4 | Click "create event" button | N/A | Event page of "SpringFest" is opened | N/A | N/A | N/A |
+| 1 | Open a group's home page | N/A | Group timeline should appear | N/A | N/A | N/A |
+| 2 | Select a template  | N/A | Templates components are shown | N/A | N/A | N/A |
+| 3 | Fill out the template | Needed info| N/A | N/A | N/A | N/A |
+| 4 | Click "Post" button | N/A | New content created in the group | N/A | N/A | N/A |
 
 
-**Post-Conditions:** A new event is created and published on the group. If group is public, event can be seen by anyone, if private, event can be seen by only group members. Event is also recorded in database.
+**Post-Conditions:** A new content is created and published on the group. If group is public, content can be seen by anyone, if private, content can be seen by only group members. Content is also recorded in database.
 
 
 ## Test Case ID: 6
 
 **Test Priority:** High
 
-**Module Name:** Sign Up
+**Module Name:** Searching
 
-**Test Title:** Sign Up
+**Test Title:** Searching for an item
 
-**Purpose:** Testing if the Sign Up functionality works as intended
+**Purpose:** Testing if the searching functionality works as intended
 
-**Related Requirements:** 1.1.1.1
+**Related Requirements:** 1.6.1, 1.6.2, 1.6.3
 
-**Test Designed By:** Yusufcan Manav
+**Test Designed By:** Muhammed Fatih Balın
 
-**Test Design Date:** 09/05/2017
+**Test Design Date:** 08/05/2017
 
-**Pre-conditions:** No
+**Pre-conditions:** The search bar should be visible
+
 
 | Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Open website's homepage | N/A | On the bottom sign up section appears. | N/A | N/A | N/A |
-| 2 | Type e-mail address  | "example@outlook.com" | N/A | N/A | N/A | N/A |
-| 3 | Type repeat e-mail address  | "example@outlook.com" | N/A | N/A | N/A | N/A |
-| 4 | Type password  | "123456" | N/A | N/A | N/A | N/A |
-| 5 | Type repeat password  | "123456" | N/A | N/A | N/A | N/A |
-| 6 | Type name  | "test" | N/A | N/A | N/A | N/A |
-| 7 | Type last name  | "case" | N/A | N/A | N/A | N/A |
-| 8 | Enter birth day  | "01/01/1990" | N/A | N/A | N/A | N/A |
-| 9 | Press enter | N/A | Redirected to the home page | N/A | N/A | N/A |
+| 1 | Locate the search box on the top of the screen | N/A | N/A | N/A | N/A | N/A |
+| 2 | Type the search word | "Chess" | N/A | N/A | N/A | N/A |
+| 3 | Press enter | N/A | Search results are shown | N/A | N/A | N/A |
+| 4 | User can user filters at the right | N/A | The filter buttons filters out the results | N/A | N/A | N/A |
 
 
-**Post-Conditions:** A new account is created if this given e-mail doesn't have an account related to it.
-
-## Test Case ID: 6
-
-**Test Priority:** Medium
-
-**Module Name:** Sign Up
-
-**Test Title:** Sign Up with Facebook
-
-**Purpose:** Testing if the Sign Up with facebook functionality works as intended
-
-**Related Requirements:** 1.1.1.2
-
-**Test Designed By:** Yusufcan Manav
-
-**Test Design Date:** 09/05/2017
-
-**Pre-conditions:** No
-
-| Steps | Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Open website's homepage | N/A | On the bottom sign up section appears. | N/A | N/A | N/A |
-| 2 | Click Connect with Facebook  | N/A | A facebook pop up should appear. | N/A | N/A | N/A |
-| 3 | Click OK in this pop up  | N/A | Redirected to the home page | N/A | N/A | N/A |
+**Post-Conditions:** Any group user or content that has chess word in it will be shown in a page then user can filter them with the buttons on the right.
 
 
-**Post-Conditions:** A new account is created if this given facebook account doesn't have an account related to it.
+

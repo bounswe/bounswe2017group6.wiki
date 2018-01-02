@@ -30,6 +30,7 @@
 ## Customer Milestone Reports
 * [Milestone 1 - 02.11.2017](https://github.com/bounswe/bounswe2017group6/blob/master/Milestone%20Report.pdf)
 * [Milestone 2 - 30.11.2017](https://github.com/bounswe/bounswe2017group6/blob/master/Milestone%20Report%202.pdf)
+* [Final Milestone - 28.12.2017 (https://github.com/bounswe/bounswe2017group6/blob/master/FinalReport.pdf)
 
 ## CmpE451 Meeting Notes
 * [Meeting 1 - 27.09.2017](https://github.com/bounswe/bounswe2017group6/wiki/Meeting-Note-27.09.2017)
